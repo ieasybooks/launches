@@ -20,14 +20,17 @@ Launch films for ieasybooks products, built with [Remotion](https://www.remotion
 - [Musicless audio files](musicless-audio/README.md): the announcement for the Musicless website's audio files
   tool, which removes the music from an MP3 or M4A file in the browser, in English and Arabic at 60 fps in 9:16 and
   4:5: the real website on a drawn Android phone, its own output for the demo, and no music.
+- [Musicless on Android](musicless-firefox-android/README.md): the how-to film for setting up Musicless in Firefox
+  on an Android phone, with uBlock Origin and Video Background Play Fix, in English and Arabic at 60 fps in 9:16:
+  real recordings of the phone, and no music.
 - [Shawared](shawared/README.md): the launch film for شوارد, Arabic poetry as it is recited, in Arabic and English
   at 60 fps in 9:16, 4:5 and 16:9: a real recitation, the live app recorded state by state and redrawn on an
   iPhone, and no music.
 
 The launch films render in 16:9 and 9:16 (Musicless and Shawared also in 4:5), the Musicless audio files film
-in 9:16 and 4:5, and the setup film in 16:9. Each directory is a self-contained project with
-its own dependencies, scripts, narration, demo data and assets. The launch films' original Git histories are
-preserved.
+in 9:16 and 4:5, the Aljam3 MCP setup film in 16:9 and the Musicless Android setup film in 9:16. Each directory
+is a self-contained project with its own dependencies, scripts, narration, demo data and assets. The launch films'
+original Git histories are preserved.
 
 ## Quick start
 
@@ -36,7 +39,7 @@ Requires Node 20+, ffmpeg and Python 3 with [uv](https://docs.astral.sh/uv/).
 From the repository root, choose a film:
 
 ```sh
-cd aljam3-desktop # or aljam3-mcp, aljam3-mcp-setup, arabi-tools, arabi-tools-ocr, arabi-tools-tashkeel, mofied, musicless, musicless-audio, shawared
+cd aljam3-desktop # or aljam3-mcp, aljam3-mcp-setup, arabi-tools, arabi-tools-ocr, arabi-tools-tashkeel, mofied, musicless, musicless-audio, musicless-firefox-android, shawared
 npm ci
 npm run studio
 ```

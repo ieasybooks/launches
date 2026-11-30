@@ -1,0 +1,238 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2024,
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+    "language": "en"
+  },
+  "clips": [
+    {
+      "id": "hook1",
+      "text": "Musicless removes the music from YouTube videos, and keeps the voices.",
+      "caption": "Musicless removes the music from YouTube videos, and keeps the voices."
+    },
+    {
+      "id": "hook2",
+      "text": "Here's how to use it on your Android phone.",
+      "caption": "Here's how to use it on your Android phone."
+    },
+    {
+      "id": "hook3",
+      "text": "Plus two free add-ons: one blocks ads, and one keeps videos playing with the screen off.",
+      "caption": "Plus two free add-ons: one blocks ads, and one keeps videos playing with the screen off."
+    },
+    {
+      "id": "hook3b",
+      "text": "And Firefox itself plays videos in a small window.",
+      "caption": "And Firefox itself plays videos in a small window."
+    },
+    {
+      "id": "ff",
+      "text": "Musicless works in Firefox.",
+      "caption": "Musicless works in Firefox.",
+      "group": "ff"
+    },
+    {
+      "id": "ffb",
+      "text": "Install Firefox from Google Play.",
+      "caption": "Install Firefox from Google Play.",
+      "group": "ff"
+    },
+    {
+      "id": "ffopen",
+      "text": "Then open it.",
+      "caption": "Then open it."
+    },
+    {
+      "id": "menu",
+      "text": "Tap the menu.",
+      "caption": "Tap the menu."
+    },
+    {
+      "id": "ext",
+      "text": "Then tap Extensions.",
+      "caption": "Then tap Extensions."
+    },
+    {
+      "id": "findmore",
+      "text": "Scroll to the bottom,",
+      "caption": "Scroll to the bottom,",
+      "group": "findmore"
+    },
+    {
+      "id": "findmoreb",
+      "text": "and tap Find more extensions.",
+      "caption": "and tap Find more extensions.",
+      "group": "findmore"
+    },
+    {
+      "id": "search",
+      "text": "This opens the add-ons site.",
+      "caption": "This opens the add-ons site.",
+      "group": "search"
+    },
+    {
+      "id": "searchb",
+      "text": "Tap the search box,",
+      "caption": "Tap the search box,",
+      "group": "search"
+    },
+    {
+      "id": "searchc",
+      "text": "and type Musicless.",
+      "caption": "and type Musicless.",
+      "group": "search"
+    },
+    {
+      "id": "result",
+      "text": "Tap Musicless.",
+      "caption": "Tap Musicless."
+    },
+    {
+      "id": "addff",
+      "text": "Then tap the blue Add to Firefox button.",
+      "caption": "Then tap the blue Add to Firefox button."
+    },
+    {
+      "id": "add",
+      "text": "Tap Add,",
+      "caption": "Tap Add,",
+      "group": "add"
+    },
+    {
+      "id": "addb",
+      "text": "then OK.",
+      "caption": "then OK.",
+      "group": "add"
+    },
+    {
+      "id": "turnon",
+      "text": "Musicless opens its page.",
+      "caption": "Musicless opens its page.",
+      "group": "turnon"
+    },
+    {
+      "id": "turnonb",
+      "text": "Tap Turn on Musicless.",
+      "caption": "Tap Turn on Musicless.",
+      "group": "turnon"
+    },
+    {
+      "id": "on",
+      "text": "And Musicless is on.",
+      "caption": "And Musicless is on."
+    },
+    {
+      "id": "extras",
+      "text": "Two more free add-ons make it even better.",
+      "caption": "Two more free add-ons make it even better."
+    },
+    {
+      "id": "manage",
+      "text": "Open the menu,",
+      "caption": "Open the menu,",
+      "group": "manage"
+    },
+    {
+      "id": "manageb",
+      "text": "tap Extensions,",
+      "caption": "tap Extensions,",
+      "group": "manage"
+    },
+    {
+      "id": "managec",
+      "text": "then Manage extensions.",
+      "caption": "then Manage extensions.",
+      "group": "manage"
+    },
+    {
+      "id": "ublock",
+      "text": "Tap the plus next to uBlock Origin.",
+      "caption": "Tap the plus next to uBlock Origin."
+    },
+    {
+      "id": "ublock2",
+      "text": "Then Add,",
+      "caption": "Then Add,",
+      "group": "ublock2"
+    },
+    {
+      "id": "ublock2b",
+      "text": "and OK. It blocks the ads.",
+      "caption": "and OK. It blocks the ads.",
+      "group": "ublock2"
+    },
+    {
+      "id": "vbpf",
+      "text": "Scroll down, and do the same for Video Background Play Fix.",
+      "caption": "Scroll down, and do the same for Video Background Play Fix."
+    },
+    {
+      "id": "keeps",
+      "text": "It keeps videos playing when you switch to another app, or turn off the screen.",
+      "caption": "It keeps videos playing when you switch to another app, or turn off the screen."
+    },
+    {
+      "id": "yt",
+      "text": "Tap the arrow at the top to go back,",
+      "caption": "Tap the arrow at the top to go back,",
+      "group": "yt"
+    },
+    {
+      "id": "ytb",
+      "text": "then tap Open YouTube.",
+      "caption": "then tap Open YouTube.",
+      "group": "yt"
+    },
+    {
+      "id": "playv",
+      "text": "Play any video.",
+      "caption": "Play any video."
+    },
+    {
+      "id": "diff",
+      "text": "The video plays with no ads.",
+      "caption": "The video plays with no ads.",
+      "group": "diff"
+    },
+    {
+      "id": "diffb",
+      "text": "Musicless takes a few seconds to remove the music, and keep the voices.",
+      "caption": "Musicless takes a few seconds to remove the music, and keep the voices.",
+      "group": "diff"
+    },
+    {
+      "id": "pip",
+      "text": "Make the video full screen,",
+      "caption": "Make the video full screen,",
+      "group": "pip"
+    },
+    {
+      "id": "pipb",
+      "text": "then press the Home button.",
+      "caption": "then press the Home button.",
+      "group": "pip"
+    },
+    {
+      "id": "pipc",
+      "text": "The video keeps playing in a small window.",
+      "caption": "The video keeps playing in a small window.",
+      "group": "pipc"
+    },
+    {
+      "id": "off",
+      "text": "And with Video Background Play Fix, it keeps playing even with the screen off.",
+      "caption": "And with Video Background Play Fix, it keeps playing even with the screen off."
+    },
+    {
+      "id": "cta",
+      "text": "Musicless on your Android phone. Set it up in a few minutes.",
+      "caption": "Musicless on your Android phone. Set it up in a few minutes."
+    }
+  ]
+}

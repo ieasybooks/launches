@@ -12,6 +12,9 @@ Launch films for ieasybooks products, built with [Remotion](https://www.remotion
   output, Arabic narration, and both aspect ratios.
 - [arabi.tools diacritization](arabi-tools-tashkeel/README.md): the film for تشكيل النص العربي, with the site's real
   شكِّلها and CATT results, diacritics drawn in gold, and both aspect ratios.
+- [Islam in 200 Q&A](islam200qa/README.md): the redesign film for الإسلام في ٢٠٠ سؤال وجواب, the first Islamic
+  open-source app under ieasybooks (2022): the 2022 app changes, on the same question, into the 2026 app, in Arabic
+  at 60 fps in 9:16 and 4:5, with the sheikh's own voice and no music.
 - [Mofied](mofied/README.md): the launch film for مفيد, curated Islamic short media with reminders and finite
   sessions, in Arabic and English, both aspect ratios at 60 fps, a drawn iPhone and no music.
 - [Musicless](musicless/README.md): the launch film for Musicless (بلا موسيقى), the browser extension that removes
@@ -27,10 +30,10 @@ Launch films for ieasybooks products, built with [Remotion](https://www.remotion
   at 60 fps in 9:16, 4:5 and 16:9: a real recitation, the live app recorded state by state and redrawn on an
   iPhone, and no music.
 
-The launch films render in 16:9 and 9:16 (Musicless and Shawared also in 4:5), the Musicless audio files film
-in 9:16 and 4:5, the Aljam3 MCP setup film in 16:9 and the Musicless Android setup film in 9:16. Each directory
-is a self-contained project with its own dependencies, scripts, narration, demo data and assets. The launch films'
-original Git histories are preserved.
+The launch films render in 16:9 and 9:16 (Musicless and Shawared also in 4:5), the Musicless audio files and
+Islam in 200 Q&A films in 9:16 and 4:5, the Aljam3 MCP setup film in 16:9 and the Musicless Android setup film in
+9:16. Each directory is a self-contained project with its own dependencies, scripts, narration, demo data and
+assets. The launch films' original Git histories are preserved.
 
 ## Quick start
 
@@ -39,7 +42,7 @@ Requires Node 20+, ffmpeg and Python 3 with [uv](https://docs.astral.sh/uv/).
 From the repository root, choose a film:
 
 ```sh
-cd aljam3-desktop # or aljam3-mcp, aljam3-mcp-setup, arabi-tools, arabi-tools-ocr, arabi-tools-tashkeel, mofied, musicless, musicless-audio, musicless-firefox-android, shawared
+cd aljam3-desktop # or aljam3-mcp, aljam3-mcp-setup, arabi-tools, arabi-tools-ocr, arabi-tools-tashkeel, islam200qa, mofied, musicless, musicless-audio, musicless-firefox-android, shawared
 npm ci
 npm run studio
 ```

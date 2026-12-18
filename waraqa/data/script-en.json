@@ -1,0 +1,106 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2024,
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+    "language": "en"
+  },
+  "clips": [
+    {
+      "id": "mark",
+      "text": "See that tiny mark?",
+      "caption": "See that tiny mark?"
+    },
+    {
+      "id": "hook",
+      "text": "Even in a thousand-page book, you want to keep it.",
+      "caption": "Even in a thousand-page book, you want to keep it."
+    },
+    {
+      "id": "brand",
+      "text": "Meet وَرَقَة. Offline Arabic O C R for modern and classical books.",
+      "caption": "Meet Waraqa. Offline Arabic OCR for modern and classical books."
+    },
+    {
+      "id": "layout",
+      "text": "Even when a page is sideways, وَرَقَة finds the lines.",
+      "caption": "Even when a page is sideways, Waraqa finds the lines."
+    },
+    {
+      "id": "types",
+      "text": "It separates the text from commentary and footnotes, and pairs the two halves of a verse.",
+      "caption": "It separates the text from commentary and footnotes, and pairs the two halves of a verse."
+    },
+    {
+      "id": "network",
+      "text": "A compact neural network reads each line and restores the reading order.",
+      "caption": "A compact neural network reads each line and restores the reading order."
+    },
+    {
+      "id": "text",
+      "text": "You get searchable text, complete with printed vowel marks and Quranic symbols.",
+      "caption": "You get searchable text, complete with printed vowel marks and Quranic symbols."
+    },
+    {
+      "id": "local",
+      "text": "No cloud refusals. No endless loops.",
+      "caption": "No cloud refusals. No endless loops."
+    },
+    {
+      "id": "test",
+      "text": "We tested seven datasets. On four, وَرَقَة matched or beat the best cloud and G P U results.",
+      "caption": "We tested seven datasets. On four, Waraqa matched or beat the best cloud and GPU results."
+    },
+    {
+      "id": "score",
+      "text": "The base character error rate? Under half a percent on Al-Ghayah, and under one percent on the Hindawi test pages.",
+      "caption": "The base character error rate? Under half a percent on Al-Ghayah, and under one percent on the Hindawi test pages.",
+      "patch_seed": 2024
+    },
+    {
+      "id": "size",
+      "text": "The reader weighs just over twenty-four megabytes.",
+      "caption": "The reader weighs just over twenty-four megabytes."
+    },
+    {
+      "id": "line",
+      "text": "On an ordinary C P U, it takes about eighty milliseconds per line.",
+      "caption": "On an ordinary CPU, it takes about eighty milliseconds per line."
+    },
+    {
+      "id": "page",
+      "text": "A full page? Two to three seconds.",
+      "caption": "A full page? Two to three seconds."
+    },
+    {
+      "id": "export",
+      "text": "Turn a scan into a searchable P D F, a Word document, or an e-book.",
+      "caption": "Turn a scan into a searchable PDF, a Word document, or an e-book."
+    },
+    {
+      "id": "code",
+      "text": "Install وَرَقَة for Python or Rust.",
+      "caption": "Install Waraqa for Python or Rust."
+    },
+    {
+      "id": "models",
+      "text": "Get the open-source code on GitHub, and the models on Hugging Face.",
+      "caption": "Get the open-source code on GitHub, and the models on Hugging Face."
+    },
+    {
+      "id": "web",
+      "text": "Or try it free in your browser at Arabi dot tools, slash O C R.",
+      "caption": "Or try it free in your browser at arabi.tools/ocr."
+    },
+    {
+      "id": "choose",
+      "text": "Choose وَرَقَة. No account needed.",
+      "caption": "Choose Waraqa. No account needed."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "language": "en",
+  "source": "assembled narration, before effects",
+  "transcriber": "scribe_v1",
+  "first_word": 0.4,
+  "last_word_end": 71.4,
+  "max_word_gap_seconds": 0.78,
+  "transcript": "See that tiny mark? Even in a thousand-page book, you want to keep it. Meet Waraqa, offline Arabic OCR for modern and classical books. Even when a page is sideways, Waraqa finds the lines. It separates the text from commentary and footnotes and pairs the two halves of a verse. A compact neural network reads each line and restores the reading order. You get searchable text, complete with printed vowel marks and Quranic symbols. No cloud refusals, no endless loops. We tested seven datasets. On four, Waraqa matched or beat the best cloud and GPU results. The base character error rate? Under half a percent on Al-Ghayah and under 1% on the Hindawi test pages. The reader weighs just over 24 megabytes. On an ordinary CPU, it takes about 80 milliseconds per line. A full page? Two to three seconds. Turn a scan into a searchable PDF, a Word document, or an e-book. Install Waraqa for Python or Rust. Get the open-source code on GitHub and the models on Hugging Face. Or try it free in your browser at arabi.tools/ocr. Choose Waraqa. No account needed."
+}

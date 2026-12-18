@@ -1,0 +1,442 @@
+{
+  "language": "ar",
+  "lines": [
+    {
+      "id": "mark",
+      "start": 0.28,
+      "end": 1.565,
+      "duration": 1.285
+    },
+    {
+      "id": "hook",
+      "start": 1.565,
+      "end": 5.805,
+      "duration": 4.24
+    },
+    {
+      "id": "brand",
+      "start": 6.135,
+      "end": 13.145,
+      "duration": 7.01
+    },
+    {
+      "id": "layout",
+      "start": 13.145,
+      "end": 17.675,
+      "duration": 4.53
+    },
+    {
+      "id": "types",
+      "start": 17.675,
+      "end": 22.035,
+      "duration": 4.36
+    },
+    {
+      "id": "network",
+      "start": 22.185,
+      "end": 27.72002,
+      "duration": 5.53502
+    },
+    {
+      "id": "text",
+      "start": 27.72,
+      "end": 32.93502,
+      "duration": 5.215
+    },
+    {
+      "id": "local",
+      "start": 32.935,
+      "end": 36.67502,
+      "duration": 3.74
+    },
+    {
+      "id": "test",
+      "start": 36.895,
+      "end": 45.19502,
+      "duration": 8.3
+    },
+    {
+      "id": "score",
+      "start": 45.375,
+      "end": 54.36502,
+      "duration": 8.99
+    },
+    {
+      "id": "size",
+      "start": 54.525,
+      "end": 59.25502,
+      "duration": 4.73
+    },
+    {
+      "id": "line",
+      "start": 59.255,
+      "end": 64.45502,
+      "duration": 5.2
+    },
+    {
+      "id": "page",
+      "start": 64.455,
+      "end": 67.77004,
+      "duration": 3.31502
+    },
+    {
+      "id": "export",
+      "start": 67.91,
+      "end": 73.53504,
+      "duration": 5.625
+    },
+    {
+      "id": "code",
+      "start": 73.815,
+      "end": 76.52504,
+      "duration": 2.71
+    },
+    {
+      "id": "models",
+      "start": 76.645,
+      "end": 81.08504,
+      "duration": 4.44
+    },
+    {
+      "id": "web",
+      "start": 81.385,
+      "end": 86.38504,
+      "duration": 5.0
+    },
+    {
+      "id": "choose",
+      "start": 86.385,
+      "end": 88.92504,
+      "duration": 2.54
+    }
+  ],
+  "effects": [
+    {
+      "at": 0.06,
+      "name": "paper",
+      "gain": 0.23
+    },
+    {
+      "at": 0.94,
+      "name": "tap",
+      "gain": 0.22
+    },
+    {
+      "at": 2.68,
+      "name": "page",
+      "gain": 0.32
+    },
+    {
+      "at": 4.92,
+      "name": "card",
+      "gain": 0.18
+    },
+    {
+      "at": 5.455,
+      "name": "whoosh",
+      "gain": 0.16
+    },
+    {
+      "at": 6.435,
+      "name": "thud",
+      "gain": 0.26
+    },
+    {
+      "at": 9.765,
+      "name": "paper",
+      "gain": 0.15
+    },
+    {
+      "at": 12.695,
+      "name": "page",
+      "gain": 0.3
+    },
+    {
+      "at": 16.545,
+      "name": "swipe",
+      "gain": 0.2
+    },
+    {
+      "at": 18.327,
+      "name": "card",
+      "gain": 0.16
+    },
+    {
+      "at": 18.92,
+      "name": "card",
+      "gain": 0.15
+    },
+    {
+      "at": 19.36,
+      "name": "card",
+      "gain": 0.14
+    },
+    {
+      "at": 20.38,
+      "name": "zip",
+      "gain": 0.11
+    },
+    {
+      "at": 21.505,
+      "name": "whoosh",
+      "gain": 0.16
+    },
+    {
+      "at": 24.55,
+      "name": "swipe",
+      "gain": 0.13
+    },
+    {
+      "at": 25.61,
+      "name": "tap",
+      "gain": 0.24
+    },
+    {
+      "at": 27.36,
+      "name": "paper",
+      "gain": 0.19
+    },
+    {
+      "at": 29.097,
+      "name": "ui_click",
+      "gain": 0.35
+    },
+    {
+      "at": 29.307,
+      "name": "paper",
+      "gain": 0.12
+    },
+    {
+      "at": 31.32,
+      "name": "card",
+      "gain": 0.17
+    },
+    {
+      "at": 32.715,
+      "name": "swipe",
+      "gain": 0.15
+    },
+    {
+      "at": 34.79,
+      "name": "tap",
+      "gain": 0.16
+    },
+    {
+      "at": 36.445,
+      "name": "page",
+      "gain": 0.32
+    },
+    {
+      "at": 37.135,
+      "name": "ui_click",
+      "gain": 0.26
+    },
+    {
+      "at": 37.278,
+      "name": "ui_click",
+      "gain": 0.26
+    },
+    {
+      "at": 37.421,
+      "name": "ui_click",
+      "gain": 0.26
+    },
+    {
+      "at": 37.564,
+      "name": "ui_click",
+      "gain": 0.26
+    },
+    {
+      "at": 37.707,
+      "name": "ui_click",
+      "gain": 0.26
+    },
+    {
+      "at": 37.85,
+      "name": "ui_click",
+      "gain": 0.26
+    },
+    {
+      "at": 37.993,
+      "name": "ui_click",
+      "gain": 0.26
+    },
+    {
+      "at": 40.095,
+      "name": "thud",
+      "gain": 0.28
+    },
+    {
+      "at": 45.255,
+      "name": "swipe",
+      "gain": 0.18
+    },
+    {
+      "at": 47.148,
+      "name": "card",
+      "gain": 0.25
+    },
+    {
+      "at": 50.115,
+      "name": "card",
+      "gain": 0.25
+    },
+    {
+      "at": 53.845,
+      "name": "whoosh",
+      "gain": 0.15
+    },
+    {
+      "at": 57.025,
+      "name": "thud",
+      "gain": 0.23
+    },
+    {
+      "at": 59.095,
+      "name": "zip",
+      "gain": 0.12
+    },
+    {
+      "at": 62.13,
+      "name": "tap",
+      "gain": 0.2
+    },
+    {
+      "at": 64.005,
+      "name": "page",
+      "gain": 0.28
+    },
+    {
+      "at": 66.15,
+      "name": "tap",
+      "gain": 0.24
+    },
+    {
+      "at": 67.46,
+      "name": "paper",
+      "gain": 0.22
+    },
+    {
+      "at": 69.12,
+      "name": "card",
+      "gain": 0.24
+    },
+    {
+      "at": 70.8,
+      "name": "card",
+      "gain": 0.23
+    },
+    {
+      "at": 72.06,
+      "name": "card",
+      "gain": 0.22
+    },
+    {
+      "at": 73.635,
+      "name": "swipe",
+      "gain": 0.16
+    },
+    {
+      "at": 74.035,
+      "name": "key0",
+      "gain": 0.18
+    },
+    {
+      "at": 74.123,
+      "name": "key1",
+      "gain": 0.18
+    },
+    {
+      "at": 74.211,
+      "name": "key2",
+      "gain": 0.18
+    },
+    {
+      "at": 74.299,
+      "name": "key3",
+      "gain": 0.18
+    },
+    {
+      "at": 74.387,
+      "name": "key0",
+      "gain": 0.18
+    },
+    {
+      "at": 74.475,
+      "name": "key1",
+      "gain": 0.18
+    },
+    {
+      "at": 74.563,
+      "name": "key2",
+      "gain": 0.18
+    },
+    {
+      "at": 74.651,
+      "name": "key3",
+      "gain": 0.18
+    },
+    {
+      "at": 74.739,
+      "name": "key0",
+      "gain": 0.18
+    },
+    {
+      "at": 74.827,
+      "name": "key1",
+      "gain": 0.18
+    },
+    {
+      "at": 74.915,
+      "name": "key2",
+      "gain": 0.18
+    },
+    {
+      "at": 75.003,
+      "name": "key3",
+      "gain": 0.18
+    },
+    {
+      "at": 75.805,
+      "name": "tap",
+      "gain": 0.19
+    },
+    {
+      "at": 76.525,
+      "name": "paper",
+      "gain": 0.16
+    },
+    {
+      "at": 78.215,
+      "name": "card",
+      "gain": 0.15
+    },
+    {
+      "at": 79.755,
+      "name": "card",
+      "gain": 0.17
+    },
+    {
+      "at": 80.705,
+      "name": "whoosh",
+      "gain": 0.16
+    },
+    {
+      "at": 83.625,
+      "name": "paper",
+      "gain": 0.18
+    },
+    {
+      "at": 86.965,
+      "name": "ui_click",
+      "gain": 0.55
+    },
+    {
+      "at": 87.615,
+      "name": "thud",
+      "gain": 0.24
+    }
+  ],
+  "speech_clips_seconds": 86.76504,
+  "seconds": 91.1
+}

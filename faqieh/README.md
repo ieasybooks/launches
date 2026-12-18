@@ -115,7 +115,8 @@ Everything recorded is committed; these tools are only for new takes.
 - **Android**: `capture/android/run.sh` does the same on an Android emulator on that Mac.
 - **Feature takes**: `scripts/features/take.py` and `take2.py` turn a recording into footage and marks
   (`public/features/<film>/`, `src/data/<film>-take.json`); `join_takes.py` joins two takes on one clock.
-  `patch_email.py` covered the demo account's email in film 11 (its unpatched take is not committed).
+  `patch_email.py` covered the demo account's email in film 11's joined take; the signed-in take it was joined
+  from (`f11a`) and the unpatched join are not committed, as they show that email.
 - **مشايخ films**: `scripts/personal/sources.py fetch` and `scripts/personal/build.sh <id> media|pages|phones|render`.
 - **Website tutorial**: `capture/tut/record.sh <take>` records `capture/tut/tut.mjs` in Chrome on Xvfb at 60 fps
   (`capture/web/grab.py` copies Xvfb's memory-mapped screen into ffmpeg). `tut.mjs` lists its `TUT_*` settings: the

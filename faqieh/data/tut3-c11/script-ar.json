@@ -1,0 +1,22 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+  "language": "ar",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "the chapter's new lines, one take (scripts/try_take.py), split at the pauses",
+ "clips": [
+  {
+   "id": "more_1",
+   "text": "في أسفلِ كلِّ صفحةٍ روابطُ مهمة: تطبيقُ فقيه على آيفون وأندرويد، وفي متجرِ آب غاليري من هواوي، تدخلُ إليه بالحسابِ نفسِه.",
+   "caption": "في أسفل كل صفحة روابط مهمة: تطبيق فقيه على آيفون وأندرويد، وفي متجر آب غاليري من هواوي، تدخل إليه بالحساب نفسه."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+import sys, time; sys.path[:0] = ["rec", "."]
+import apps, s, rec
+from act import Actor, by_text
+name = sys.argv[1]
+t, sess = apps.prepare("claude", dsf=2)
+s.send("Target.activateTarget", {"targetId": t})
+apps.go("claude", "https://claude.ai/new", wait=4)
+print("visibility:", s.js(sess, "document.visibilityState"))
+take = rec.Take(sess, name)
+a = Actor(sess, take); a.calibrate()
+time.sleep(1.6)
+a.click_el(by_text("nav a, nav button", "Plugins"), "Plugins")
+a.wait_for(by_text("button", "Add") + " != null", 15); time.sleep(1.4)
+a.click_el(by_text("button", "Add"), "Add")
+a.wait_for(by_text("[role=menuitem], button, a, div", "Add custom connector") + " != null", 10); time.sleep(0.6)
+a.click_el(by_text("[role=menuitem], button, a, div", "Add custom connector"), "Add custom connector")
+a.wait_for("document.activeElement && document.activeElement.tagName === 'INPUT'", 10); time.sleep(1.0)
+a.paste("https://faqieh.com/mcp", "server url")
+time.sleep(1.1)
+a.click_el(by_text("button", "Continue"), "Continue")
+a.wait_for(by_text("button", "Cancel") + " && " + by_text("label, div, span", "Sign-in method", False) + " != null", 20); time.sleep(2.2)
+a.click_el(by_text("button", "Add") .replace(".sort(", ".filter(e => e.closest('[role=dialog]')).sort("), "Add (dialog)")
+a.wait_for("/Connected|Read-only tools/.test(document.body.innerText)", 30); time.sleep(3.0)
+print(take.stop())
+s.shot(sess, f"takes/{name}-end.png", "jpeg")

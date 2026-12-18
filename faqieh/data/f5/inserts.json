@@ -1,0 +1,32 @@
+{
+ "sheikh": {
+  "source": "public/audio/source/ismail-279342-1127a.wav",
+  "about": "Sheikh خالد إسماعيل, «شرح رياض الصالحين ٢٧١ - باب الكرم والجود» (faqieh.com media 279342), the lesson's hosted audio (YouTube runs 0.0353 s ahead of it): the clip the take sets with «ضبط البداية هنا» / «ضبط النهاية هنا» (18:47.30–18:58.70) and plays with «معاينة الاختيار», cut at his two pauses so its words show in three captions; played back to back it is the one clip. This part: 18:47.30–18:50.77.",
+  "language": "ara",
+  "lufs": -23.0,
+  "captions": {
+   "ar": "إن كنت تحفر بئرًا حتى يشرب الناس من الماء،",
+   "en": ""
+  }
+ },
+ "sheikh2": {
+  "source": "public/audio/source/ismail-279342-1127b.wav",
+  "about": "Sheikh خالد إسماعيل, «شرح رياض الصالحين ٢٧١ - باب الكرم والجود» (faqieh.com media 279342), the lesson's hosted audio (YouTube runs 0.0353 s ahead of it): the clip the take sets with «ضبط البداية هنا» / «ضبط النهاية هنا» (18:47.30–18:58.70) and plays with «معاينة الاختيار», cut at his two pauses so its words show in three captions; played back to back it is the one clip. This part: 18:50.77–18:54.11.",
+  "language": "ara",
+  "lufs": -23.0,
+  "captions": {
+   "ar": "فأنت عندما تكفل داعيًا أو معلّمًا،",
+   "en": ""
+  }
+ },
+ "sheikh3": {
+  "source": "public/audio/source/ismail-279342-1127c.wav",
+  "about": "Sheikh خالد إسماعيل, «شرح رياض الصالحين ٢٧١ - باب الكرم والجود» (faqieh.com media 279342), the lesson's hosted audio (YouTube runs 0.0353 s ahead of it): the clip the take sets with «ضبط البداية هنا» / «ضبط النهاية هنا» (18:47.30–18:58.70) and plays with «معاينة الاختيار», cut at his two pauses so its words show in three captions; played back to back it is the one clip. This part: 18:54.11–18:58.70.",
+  "language": "ara",
+  "lufs": -23.0,
+  "captions": {
+   "ar": "فأنت تسقي قلوب هؤلاء الناس من العلم النافع.",
+   "en": ""
+  }
+ }
+}

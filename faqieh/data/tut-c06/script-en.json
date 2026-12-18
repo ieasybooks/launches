@@ -1,0 +1,67 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "one continuous take per chapter, a calm explaining delivery, split at the pauses (scripts/gen_take.py)",
+ "clips": [
+  {
+   "id": "tools_1",
+   "text": "Now let's look at the lesson's tools. The first one downloads the whole transcript: click the download button here, next to the search box.",
+   "caption": "Now let's look at the lesson's tools. The first one downloads the whole transcript: click the download button here, next to the search box."
+  },
+  {
+   "id": "tools_2",
+   "text": "Pick the format that suits you: a PDF, a subtitle file, or plain text. Let's pick the subtitle file, and click Download transcript.",
+   "caption": "Pick the format that suits you: a PDF, a subtitle file, or plain text. Let's pick the subtitle file, and click Download transcript."
+  },
+  {
+   "id": "tools_3",
+   "text": "The file downloads with the lesson's title as its name, as you can see at the top of the browser.",
+   "caption": "The file downloads with the lesson's title as its name, as you can see at the top of the browser."
+  },
+  {
+   "id": "tools_4",
+   "text": "The second tool is Trim audio: it takes a clip of the lesson as an audio file. Click Set start here, and the clip starts where the video is now.",
+   "caption": "The second tool is Trim audio: it takes a clip of the lesson as an audio file. Click Set start here, and the clip starts where the video is now."
+  },
+  {
+   "id": "tools_5",
+   "text": "You can also type a time in yourself, like we do here for the end.",
+   "caption": "You can also type a time in yourself, like we do here for the end."
+  },
+  {
+   "id": "tools_6",
+   "text": "Then we listen to it with Preview selection.",
+   "caption": "Then we listen to it with Preview selection."
+  },
+  {
+   "id": "tools_6b",
+   "text": "And we download it with Download selection.",
+   "caption": "And we download it with Download selection."
+  },
+  {
+   "id": "tools_7",
+   "text": "To share the lesson from a particular moment, play the video, then pause it at that moment.",
+   "caption": "To share the lesson from a particular moment, play the video, then pause it at that moment."
+  },
+  {
+   "id": "tools_8",
+   "text": "Then click the share button, and choose Start at the current time, so the link opens the lesson where we paused it. Then copy the link.",
+   "caption": "Then click the share button, and choose Start at the current time, so the link opens the lesson where we paused it. Then copy the link."
+  },
+  {
+   "id": "tools_9",
+   "text": "When you finish a lesson, click Mark as watched at the bottom of the panel. If you clicked it by mistake, click it again to undo it.",
+   "caption": "When you finish a lesson, click Mark as watched at the bottom of the panel. If you clicked it by mistake, click it again to undo it."
+  }
+ ]
+}

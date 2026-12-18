@@ -1,0 +1,72 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "the chapter's new lines, one take (scripts/try_take.py), split at the pauses",
+ "clips": [
+  {
+   "id": "tools_1",
+   "text": "Now the lesson's tools. The first one downloads the whole transcript, with the download button here, next to the search box.",
+   "caption": "Now the lesson's tools. The first one downloads the whole transcript, with the download button here, next to the search box."
+  },
+  {
+   "id": "tools_2",
+   "text": "Pick the format you need: a PDF document, SRT subtitles with timestamps, or plain text. Let's pick SRT, and click Download transcript.",
+   "caption": "Pick the format you need: a PDF document, SRT subtitles with timestamps, or plain text. Let's pick SRT, and click Download transcript."
+  },
+  {
+   "id": "tools_3",
+   "text": "Above the transcript there's a search box that searches just this lesson. Let's type in the Arabic word for connection.",
+   "caption": "Above the transcript there's a search box that searches just this lesson. Let's type in the Arabic word for connection."
+  },
+  {
+   "id": "tools_4",
+   "text": "It shows the lines with that word. Let's click this line's time and listen.",
+   "caption": "It shows the lines with that word. Let's click this line's time and listen."
+  },
+  {
+   "id": "tools_5",
+   "text": "Let's pause here, and click the line itself to bring up its menu. Copy copies the line's text, to paste wherever you like.",
+   "caption": "Let's pause here, and click the line itself to bring up its menu. Copy copies the line's text, to paste wherever you like."
+  },
+  {
+   "id": "tools_6",
+   "text": "Click the line again and choose Clip: the Trim audio tool opens with the line's start and end.",
+   "caption": "Click the line again and choose Clip: the Trim audio tool opens with the line's start and end."
+  },
+  {
+   "id": "tools_7",
+   "text": "You can also type a time in yourself, like we do here for the end.",
+   "caption": "You can also type a time in yourself, like we do here for the end."
+  },
+  {
+   "id": "tools_8",
+   "text": "Then we listen to it with Preview selection.",
+   "caption": "Then we listen to it with Preview selection."
+  },
+  {
+   "id": "tools_9",
+   "text": "And we download it with Download selection.",
+   "caption": "And we download it with Download selection."
+  },
+  {
+   "id": "tools_10",
+   "text": "To share the lesson from a particular moment, pause it there first. It's paused now at the start of the clip.",
+   "caption": "To share the lesson from a particular moment, pause it there first. It's paused now at the start of the clip."
+  },
+  {
+   "id": "tools_11",
+   "text": "Click the share button, choose Start at the current time, and copy the link.",
+   "caption": "Click the share button, choose Start at the current time, and copy the link."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "tag": "[speaking quickly]",
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+  "language": "ar"
+ },
+ "take": "one continuous take of every line, split at the pauses (scripts/gen_take.py); the end card's «فقيه، حمِّله الآن…» is data/cta (2026-12-07)",
+ "clips": [
+  {
+   "id": "s1",
+   "text": "الدرسُ لا يحتاجُ أن تبقى أمامَ الشاشة.",
+   "caption": "الدرس لا يحتاج أن تبقى أمام الشاشة."
+  },
+  {
+   "id": "s2",
+   "text": "أوقِفِ الفيديو، واختَرْ «صوتيات»،",
+   "caption": "أوقف الفيديو، واختر «صوتيات»،"
+  },
+  {
+   "id": "s3",
+   "text": "وأغلِقِ الشاشة، والشيخُ يُكمِلُ درسَه.",
+   "caption": "وأغلق الشاشة، والشيخ يُكمل درسه."
+  },
+  {
+   "id": "s4",
+   "text": "وتحكَّمْ فيه من شاشةِ القفل.",
+   "caption": "وتحكّم فيه من شاشة القفل."
+  },
+  {
+   "id": "s5",
+   "text": "في طريقِك، وفي عملِك، الدرسُ معك، على آيفون وأندرويد.",
+   "caption": "في طريقك، وفي عملك، الدرس معك، على آيفون وأندرويد."
+  }
+ ]
+}

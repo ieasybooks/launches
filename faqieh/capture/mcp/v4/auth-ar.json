@@ -1,0 +1,33 @@
+{
+ "opts": [
+  [
+   "OAUTH",
+   "OAuth",
+   false,
+   false
+  ],
+  [
+   "NONE",
+   "بدون مصادقة",
+   false,
+   false
+  ],
+  [
+   "MIXED",
+   "OAuth أو بدون مصادقة",
+   false,
+   false
+  ]
+ ],
+ "value": "OAUTH",
+ "rect": [
+  440,
+  488,
+  560,
+  36
+ ],
+ "font": "14px -apple-system-body, ui-sans-serif, -apple-system, system-ui, \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+ "appearance": "none",
+ "dir": "rtl",
+ "label": "الأيقونة (اختيارية)\nPNG فقط. للحصول على أفضل النتائج، استخدم"
+}

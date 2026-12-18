@@ -1,0 +1,47 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "the chapter's new lines, one take (scripts/try_take.py), split at the pauses",
+ "clips": [
+  {
+   "id": "day2_1",
+   "text": "The next day, we come back to فقيه to carry on with the lesson. Open My space from the sidebar.",
+   "caption": "The next day, we come back to فقيه to carry on with the lesson. Open My space from the sidebar."
+  },
+  {
+   "id": "day2_1a",
+   "text": "We type the site's address in the browser. We're still signed in, so there's no need to sign in again.",
+   "caption": "We type the site's address in the browser. We're still signed in, so there's no need to sign in again."
+  },
+  {
+   "id": "day2_2",
+   "text": "At the top is the last lesson we were on. Click Resume media, and it carries on from where we stopped.",
+   "caption": "At the top is the last lesson we were on. Click Resume media, and it carries on from where we stopped."
+  },
+  {
+   "id": "day2_3",
+   "text": "Back in My space, here's everything we saved: our notes, our bookmarks, and our notebooks.",
+   "caption": "Back in My space, here's everything we saved: our notes, our bookmarks, and our notebooks."
+  },
+  {
+   "id": "day2_4",
+   "text": "History has every lesson we opened, by day: today, and yesterday, each with the minute where we stopped.",
+   "caption": "History has every lesson we opened, by day: today, and yesterday, each with the minute where we stopped."
+  },
+  {
+   "id": "day2_5",
+   "text": "You can delete any lesson from your history with this delete button.",
+   "caption": "You can delete any lesson from your history with this delete button."
+  }
+ ]
+}

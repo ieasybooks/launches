@@ -1,0 +1,47 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "tag": "[speaking quickly]",
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+  "language": "ar"
+ },
+ "take": "one continuous take of every line, split at the pauses (scripts/gen_take.py); the end card's «حمِّله الآن…» is the main film's own recording",
+ "clips": [
+  {
+   "id": "s1",
+   "text": "اكتُبْ سؤالَك من أيِّ صفحةٍ في فقيه…",
+   "caption": "اكتب سؤالك من أيّ صفحة في فقيه…"
+  },
+  {
+   "id": "s2",
+   "text": "فتظهرُ الإجاباتُ وأنت تكتب، من كلامِ العلماءِ أنفسِهم.",
+   "caption": "فتظهر الإجابات وأنت تكتب، من كلام العلماء أنفسهم."
+  },
+  {
+   "id": "s3",
+   "text": "ضيِّقِ النتائجَ بالمتحدِّث، ولو أخطأتَ في كتابةِ اسمِه…",
+   "caption": "ضيّق النتائج بالمتحدث، ولو أخطأتَ في كتابة اسمه…"
+  },
+  {
+   "id": "s4",
+   "text": "وبالمدّةِ وتاريخِ النشر، ورتِّبْها كما تريد.",
+   "caption": "…وبالمدة وتاريخ النشر، ورتّبها كما تريد."
+  },
+  {
+   "id": "s5",
+   "text": "ثم اضغطْ على النتيجة، فيبدأُ الدرسُ من اللحظةِ نفسِها.",
+   "caption": "ثم اضغط على النتيجة، فيبدأ الدرس من اللحظة نفسها."
+  },
+  {
+   "id": "s6",
+   "text": "ابحثْ في التفريغات، والموادّ، وقوائمِ التشغيل، والمتحدِّثين، والقنوات.",
+   "caption": "ابحث في التفريغات، والمواد، وقوائم التشغيل، والمتحدثين، والقنوات."
+  }
+ ]
+}

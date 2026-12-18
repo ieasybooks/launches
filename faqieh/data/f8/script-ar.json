@@ -1,0 +1,47 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2024,
+    "tag": "[speaking quickly]",
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+    "language": "ar"
+  },
+  "take": "one continuous take of every line, split at the pauses (scripts/gen_take.py); the end card's «فقيه، حمِّله الآن…» is data/cta",
+  "clips": [
+    {
+      "id": "s1",
+      "text": "لكلٍّ منّا مشايخُ يتابعُ دروسَهم.",
+      "caption": "لكلٍّ منّا مشايخ يتابع دروسهم."
+    },
+    {
+      "id": "s2",
+      "text": "ابحثْ عن شيخِك، واضغطِ القلبَ على بطاقتِه،",
+      "caption": "ابحث عن شيخك، واضغط القلب على بطاقته،"
+    },
+    {
+      "id": "s3",
+      "text": "فيتقدَّمُ على غيرِه في القائمة.",
+      "caption": "فيتقدّم على غيره في القائمة."
+    },
+    {
+      "id": "s4",
+      "text": "وافتحْ صفحتَه: قوائمُ تشغيلِه، ودروسُه، ومقاطعُه القصيرة،",
+      "caption": "وافتح صفحته: قوائم تشغيله، ودروسه، ومقاطعه القصيرة،"
+    },
+    {
+      "id": "s5",
+      "text": "وساعاتُ علمِه كلُّها، في مكانٍ واحد.",
+      "caption": "وساعات علمه كلّها، في مكان واحد."
+    },
+    {
+      "id": "s6",
+      "text": "وابحثْ في دروسِه عمّا تريد.",
+      "caption": "وابحث في دروسه عمّا تريد."
+    }
+  ]
+}

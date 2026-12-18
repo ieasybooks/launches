@@ -1,0 +1,47 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "one continuous take per chapter, a calm explaining delivery, split at the pauses (scripts/gen_take.py)",
+ "clips": [
+  {
+   "id": "people_1",
+   "text": "We liked what the sheikh said, and we want more of his lessons. Open Speakers from the sidebar, and type his name in the search.",
+   "caption": "We liked what the sheikh said, and we want more of his lessons. Open Speakers from the sidebar, and type his name in the search."
+  },
+  {
+   "id": "people_2",
+   "text": "Then open his page. It has tabs for his media, his Shorts and his playlists.",
+   "caption": "Then open his page. It has tabs for his media, his Shorts and his playlists."
+  },
+  {
+   "id": "people_3",
+   "text": "You can search his lessons from here. Let's type the programme's name.",
+   "caption": "You can search his lessons from here. Let's type the programme's name."
+  },
+  {
+   "id": "people_4",
+   "text": "Click Favorite, and he moves to the top of the speakers list.",
+   "caption": "Click Favorite, and he moves to the top of the speakers list."
+  },
+  {
+   "id": "people_5",
+   "text": "Channels work like speakers: search for the channel, open its page, and add it to your favorites.",
+   "caption": "Channels work like speakers: search for the channel, open its page, and add it to your favorites."
+  },
+  {
+   "id": "people_6",
+   "text": "And in Playlists, you find a series by its title, and search inside its lessons.",
+   "caption": "And in Playlists, you find a series by its title, and search inside its lessons."
+  }
+ ]
+}

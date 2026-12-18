@@ -1,0 +1,62 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "one continuous take per chapter, a calm explaining delivery, split at the pauses (scripts/gen_take.py)",
+ "clips": [
+  {
+   "id": "study_1",
+   "text": "Now we click the line again, and choose Note.",
+   "caption": "Now we click the line again, and choose Note."
+  },
+  {
+   "id": "study_2",
+   "text": "We write down what we took from this line,",
+   "caption": "We write down what we took from this line,"
+  },
+  {
+   "id": "study_3",
+   "text": "and click Save.",
+   "caption": "and click Save."
+  },
+  {
+   "id": "study_4",
+   "text": "The note is saved to our account. To save the line itself, so you can come back to it later, choose Save from the same menu.",
+   "caption": "The note is saved to our account. To save the line itself, so you can come back to it later, choose Save from the same menu."
+  },
+  {
+   "id": "study_5",
+   "text": "At the top of the panel there are more tabs. Notes has the note we wrote, and Bookmarks has the line we saved.",
+   "caption": "At the top of the panel there are more tabs. Notes has the note we wrote, and Bookmarks has the line we saved."
+  },
+  {
+   "id": "study_5b",
+   "text": "And the Notebook is where you write a summary of the whole lesson.",
+   "caption": "And the Notebook is where you write a summary of the whole lesson."
+  },
+  {
+   "id": "study_6",
+   "text": "We type a title, turn what follows into a bulleted list, and write down what we learned.",
+   "caption": "We type a title, turn what follows into a bulleted list, and write down what we learned."
+  },
+  {
+   "id": "study_7",
+   "text": "There's no save button: the notebook saves itself as we type.",
+   "caption": "There's no save button: the notebook saves itself as we type."
+  },
+  {
+   "id": "study_8",
+   "text": "Back to the transcript. The line's menu also has Copy, to copy its text and paste it wherever you like.",
+   "caption": "Back to the transcript. The line's menu also has Copy, to copy its text and paste it wherever you like."
+  }
+ ]
+}

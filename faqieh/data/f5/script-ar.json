@@ -1,0 +1,43 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2024,
+    "tag": "[speaking quickly]",
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+    "language": "ar"
+  },
+  "take": "one continuous take of every line, split at the pauses (scripts/gen_take.py); the end card's «فقيه، حمِّله الآن…» is data/cta (2026-12-07)",
+  "clips": [
+    {
+      "id": "s1",
+      "text": "سمعتَ كلمةً، وتمنّيتَ لو يسمعُها غيرُك؟",
+      "caption": "سمعت كلمة تودّ لو يسمعها غيرك؟",
+      "patch_seed": 2026
+    },
+    {
+      "id": "s2",
+      "text": "افتحْ «أدواتِ الدرس»، واختَرْ «قصَّ الصوت»، واكتُبْ بدايتَها ونهايتَها،",
+      "caption": "افتح «أدوات الدرس»، واختر «قص الصوت»، واكتب بدايتها ونهايتها،"
+    },
+    {
+      "id": "s3",
+      "text": "واستمِعْ إليها…",
+      "caption": "واستمع إليها…"
+    },
+    {
+      "id": "s4",
+      "text": "ثم نزِّلْها مقطعًا صوتيًّا، وأرسِلْها من هاتفِك.",
+      "caption": "ثم نزّلها مقطعًا صوتيًّا، وأرسلها من هاتفك."
+    },
+    {
+      "id": "s5",
+      "text": "أو أرسِلْ رابطَ الدرس، يبدأُ من الدقيقةِ نفسِها.",
+      "caption": "أو أرسل رابط الدرس، يبدأ من الدقيقة نفسها."
+    }
+  ]
+}

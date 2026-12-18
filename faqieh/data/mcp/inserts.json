@@ -1,0 +1,62 @@
+{
+ "fawzan_q": {
+  "source": "public/audio/source/fawzan-573379-q.wav",
+  "about": "«ما حكم زكاة الذهب الملبوس؟ - الشيخ صالح الفوزان» (faqieh.com media 573379, YouTube kd4-JBQ8Hro), 0:04.30–0:08.10: the presenter reads the question. Claude's Arabic answer (take claude-ask-ar-4) links to 0:04.",
+  "language": "ara",
+  "lufs": -23.0,
+  "captions": {
+   "ar": "سؤالها الآخر تقول: ما حكم زكاة الذهب الملبوس؟",
+   "en": "Her other question: what is the ruling on zakat on gold jewellery that is worn?"
+  }
+ },
+ "fawzan": {
+  "source": "public/audio/source/fawzan-573379-a.wav",
+  "about": "The same clip, 0:09.90–0:15.95: Sheikh صالح الفوزان's answer.",
+  "language": "ara",
+  "lufs": -23.0,
+  "captions": {
+   "ar": "الذي يُلبَس ويُعَدّ للُّبس، الصحيح، وهو قول جمهور أهل العلم، أنه لا زكاة فيه.",
+   "en": "Jewellery that is worn and kept for wearing: the correct view, held by most scholars, is that there is no zakat on it."
+  }
+ },
+ "ibnbaz_q": {
+  "source": "public/audio/source/ibnbaz-525241-q.wav",
+  "about": "«127 هل تجب الزكاة في الذهب المستعمل للزينة؟ للإمام ابن باز» (faqieh.com media 525241, YouTube r-nC5DFNhUU), 0:00.15–0:04.10: the question read out. Claude's English answer (take claude-ask-en-3) links to 0:00.",
+  "language": "ara",
+  "lufs": -23.0,
+  "captions": {
+   "ar": "هل الذهب المستعمل للزينة ونحوه تجب فيه الزكاة؟",
+   "en": "Is zakat due on gold that is worn for adornment, and the like?"
+  }
+ },
+ "ibnbaz": {
+  "source": "public/audio/source/ibnbaz-525241-a.wav",
+  "about": "The same clip, 0:05.15–0:15.25: Sheikh عبد العزيز بن باز's answer.",
+  "language": "ara",
+  "lufs": -23.0,
+  "captions": {
+   "ar": "المصوغ فيه الزكاة. فيه خلاف بين العلماء: بعض العلماء عنده المستعمل لا زكاة فيه، ولكن المصوغ فيه الزكاة؛ يعني لعموم الأدلة.",
+   "en": "Zakat is due on jewellery. The scholars differ: some hold there is no zakat on what is worn, but zakat is due on jewellery, because of the general evidence."
+  }
+ },
+ "fawzan438_q": {
+  "source": "public/audio/source/fawzan-573438-q.wav",
+  "about": "«2627 - هل في الحلي المستعمل للزينة زكاة؟ - الشيخ صالح الفوزان» (faqieh.com media 573438, YouTube ykd-zv7RM4Q), 0:07.45–0:14.20: the presenter reads the question (cut before «وخصوصًا هذا الحلي من الفضة»). Claude's English answer (take claude-ask-en-6) links to 0:26. Owner 2026-12-09: the English film's answer must agree with the Arabic one (no zakat on worn jewellery), so ابن باز 525241 was replaced.",
+  "language": "ara",
+  "lufs": -23.0,
+  "captions": {
+   "ar": "الراجح في نظركم وفي أقوال العلماء في زكاة الحلي المستعمل؟",
+   "en": "In your view, and among the scholars' opinions, what is the strongest position on zakat on jewellery that is worn?"
+  }
+ },
+ "fawzan438": {
+  "source": "public/audio/source/fawzan-573438-a.wav",
+  "about": "The same clip, 0:21.95–0:33.00 (the clip cuts from the presenter to the sheikh at 0:21.93): Sheikh صالح الفوزان's answer.",
+  "language": "ara",
+  "lufs": -23.0,
+  "captions": {
+   "ar": "الراجح الذي عليه الفتوى في هذه البلاد أنه لا زكاة في الحلي الذي يُعَدّ للاستعمال والزينة.",
+   "en": "The preferred view, on which fatwas are given in this country, is that there is no zakat on jewellery kept for use and adornment."
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "faqieh-launch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Faqieh (فقيه) launch films: the main film, twelve feature films, the films for scholars (مشايخ), the MCP setup film and the website tutorial",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ieasybooks/launches.git",
+    "directory": "faqieh"
+  },
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/join_parts.mjs",
+    "studio": "remotion studio",
+    "capture": "node capture/capture.mjs",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.533",
+    "@remotion/cli": "4.0.533",
+    "@remotion/renderer": "4.0.533",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.533"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "playwright": "1.64.1",
+    "typescript": "7.0.2"
+  }
+}

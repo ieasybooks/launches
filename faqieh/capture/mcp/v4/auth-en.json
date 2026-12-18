@@ -1,0 +1,33 @@
+{
+ "opts": [
+  [
+   "OAUTH",
+   "OAuth",
+   false,
+   false
+  ],
+  [
+   "NONE",
+   "No authentication",
+   false,
+   false
+  ],
+  [
+   "MIXED",
+   "OAuth or no authentication",
+   false,
+   false
+  ]
+ ],
+ "value": "OAUTH",
+ "rect": [
+  440,
+  472,
+  560,
+  36
+ ],
+ "font": "14px -apple-system-body, ui-sans-serif, -apple-system, system-ui, \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+ "appearance": "none",
+ "dir": "ltr",
+ "label": "Icon (optional)\nPNG only. Best results at 256 x 256 px or la"
+}

@@ -1,0 +1,32 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+  "language": "ar",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "one continuous take per chapter, a calm explaining delivery, split at the pauses (scripts/gen_take.py)",
+ "clips": [
+  {
+   "id": "shorts_1",
+   "text": "وفي الصفحةِ الرئيسية قسمٌ عنوانُه «مَقاطِعُ قصيرة»: فوائدُ قصيرةٌ من دروسِ العلماء. نفتحُ واحدًا.",
+   "caption": "وفي الصفحة الرئيسية قسم عنوانه «مقاطع قصيرة»: فوائد قصيرة من دروس العلماء. نفتح واحدا."
+  },
+  {
+   "id": "shorts_2",
+   "text": "وننتقلُ إلى المقطعِ التالي بهذا السهم، أو بسهمِ لوحةِ المفاتيح.",
+   "caption": "وننتقل إلى المقطع التالي بهذا السهم، أو بسهم لوحة المفاتيح."
+  },
+  {
+   "id": "shorts_3",
+   "text": "وإذا ضَغَطْتَ عنوانَ المقطعِ، فَتَحْتَ صفحتَه.",
+   "caption": "وإذا ضغطت عنوان المقطع، فتحت صفحته."
+  }
+ ]
+}

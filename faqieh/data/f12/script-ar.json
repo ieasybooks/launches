@@ -1,0 +1,47 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2024,
+    "tag": "[speaking quickly]",
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+    "language": "ar"
+  },
+  "take": "one continuous take of every line, split at the pauses (scripts/gen_take.py); the end card's «فقيه، حمِّله الآن…» is data/cta",
+  "clips": [
+    {
+      "id": "s1",
+      "text": "تكتبُ خُطبةً أو درسًا؟",
+      "caption": "تكتب خطبة أو درسًا؟"
+    },
+    {
+      "id": "s2",
+      "text": "ابحثْ عن موضوعِك في دروسِ العلماء،",
+      "caption": "ابحث عن موضوعك في دروس العلماء،"
+    },
+    {
+      "id": "s3",
+      "text": "ثم اضغطْ «تحميل النتائج»،",
+      "caption": "ثم اضغط «تحميل النتائج»،"
+    },
+    {
+      "id": "s4",
+      "text": "فتجدُها في جدولٍ واحد:",
+      "caption": "فتجدها في جدول واحد:"
+    },
+    {
+      "id": "s5",
+      "text": "كلُّ موضعٍ بنصِّه، ووقتِه، ودرسِه، وشيخِه،",
+      "caption": "كل موضع بنصه، ووقته، ودرسه، وشيخه،"
+    },
+    {
+      "id": "s6",
+      "text": "ورابطٍ يفتحُ الدرسَ من اللحظةِ نفسِها.",
+      "caption": "ورابط يفتح الدرس من اللحظة نفسها."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "what": {
+    "about": "The mark and «مجانية بلا إعلانات» first, then the initiative, then what it is for.",
+    "ar": ["من مبادرة", "تقرب"]
+  },
+  "search": {
+    "about": "The question typed; the results and the hit landing on the minute; the lesson playing there.",
+    "ar": ["فيصل", "ويشاهدكم"]
+  },
+  "find": {
+    "about": "The transcript's own search, then the tap that moves the lesson.",
+    "ar": ["وينتقل"]
+  },
+  "study": {
+    "about": "A note on its line, then the bookmark.",
+    "ar": ["ويحفظ"]
+  },
+  "resume": {
+    "about": "مساحتي and the lesson resumed, then the same minute on every device.",
+    "ar": ["على الويب"]
+  }
+}

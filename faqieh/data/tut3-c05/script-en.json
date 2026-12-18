@@ -1,0 +1,77 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "the chapter's new lines, one take (scripts/try_take.py), split at the pauses",
+ "clips": [
+  {
+   "id": "acct_1",
+   "text": "Back to the transcript. There's something in this line we'd like to write down: click it, and choose Note.",
+   "caption": "Back to the transcript. There's something in this line we'd like to write down: click it, and choose Note."
+  },
+  {
+   "id": "acct_2",
+   "text": "The site asks us to sign in, because notes are kept in your account, and the account is free. We click Sign up.",
+   "caption": "The site asks us to sign in, because notes are kept in your account, and the account is free. We click Sign up."
+  },
+  {
+   "id": "acct_3",
+   "text": "You can sign up with Google or Apple, but we'll choose Continue with email.",
+   "caption": "You can sign up with Google or Apple, but we'll choose Continue with email."
+  },
+  {
+   "id": "acct_4",
+   "text": "We type a name, an email address and a password, then the password again to confirm it.",
+   "caption": "We type a name, an email address and a password, then the password again to confirm it."
+  },
+  {
+   "id": "acct_5",
+   "text": "Then click Sign up.",
+   "caption": "Then click Sign up."
+  },
+  {
+   "id": "acct_6",
+   "text": "The site tells us it has sent our email a message, with a link to confirm the account.",
+   "caption": "The site tells us it has sent our email a message, with a link to confirm the account."
+  },
+  {
+   "id": "acct_7",
+   "text": "We open our email in a new tab, and type its address in the address bar.",
+   "caption": "We open our email in a new tab, and type its address in the address bar."
+  },
+  {
+   "id": "acct_7b",
+   "text": "There's a message from فقيه. We open it, and click Confirm my email address.",
+   "caption": "There's a message from فقيه. We open it, and click Confirm my email address."
+  },
+  {
+   "id": "acct_8",
+   "text": "Our email is confirmed, and the sign-in page has opened. Click Continue with email, and type the email and password,",
+   "caption": "Our email is confirmed, and the sign-in page has opened. Click Continue with email, and type the email and password,"
+  },
+  {
+   "id": "acct_8b",
+   "text": "then click Sign in.",
+   "caption": "then click Sign in."
+  },
+  {
+   "id": "acct_9",
+   "text": "We're signed in, and the site has brought us back to the same line. We choose Note again.",
+   "caption": "We're signed in, and the site has brought us back to the same line. We choose Note again."
+  },
+  {
+   "id": "acct_9m",
+   "text": "We go back to Audio, as before.",
+   "caption": "We go back to Audio, as before."
+  }
+ ]
+}

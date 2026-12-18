@@ -1,0 +1,48 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2024,
+    "tag": "[speaking quickly]",
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+    "language": "ar"
+  },
+  "take": "one continuous take of every line, split at the pauses (scripts/gen_take.py); the end card's «فقيه، حمِّله الآن…» is data/cta",
+  "clips": [
+    {
+      "id": "s1",
+      "text": "ابدأِ الدرسَ على حاسوبِك،",
+      "caption": "ابدأ الدرس على حاسوبك،"
+    },
+    {
+      "id": "s2",
+      "text": "واكتبْ فائدتَك على سطرِها،",
+      "caption": "واكتب فائدتك على سطرها،"
+    },
+    {
+      "id": "s3",
+      "text": "ثم افتحْ «مساحتي» على هاتفِك، واضغطْ «متابعة الاستماع»،",
+      "caption": "ثم افتح «مساحتي» على هاتفك، واضغط «متابعة الاستماع»،"
+    },
+    {
+      "id": "s4",
+      "text": "فيُكمِلُ الدرسَ من الدقيقةِ نفسِها،",
+      "caption": "فيُكمل الدرس من الدقيقة نفسها،"
+    },
+    {
+      "id": "s5",
+      "text": "واضغطْ «ابدأ الدراسة»، وفي «أدواتِ الدرس» تجدُ فائدتَك.",
+      "caption": "واضغط «ابدأ الدراسة»، وفي «أدوات الدرس» تجد فائدتك.",
+      "patch_seed": 2024
+    },
+    {
+      "id": "s6",
+      "text": "حسابٌ واحد، على الحاسوبِ وآيفون وأندرويد.",
+      "caption": "حساب واحد، على الحاسوب وآيفون وأندرويد."
+    }
+  ]
+}

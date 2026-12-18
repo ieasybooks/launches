@@ -1,0 +1,44 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2024,
+    "tag": "[speaking quickly]",
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+    "language": "ar"
+  },
+  "take": "one continuous take of every line, split at the pauses (scripts/gen_take.py); the end card's «فقيه، حمِّله الآن…» is data/cta",
+  "clips": [
+    {
+      "id": "s1",
+      "text": "فائدةٌ تريدُ أن تحفظَها؟",
+      "caption": "فائدة تريد أن تحفظها؟"
+    },
+    {
+      "id": "s2",
+      "text": "سجِّلْ دخولَك بجوجل أو آبل، بلمسةٍ واحدة،",
+      "caption": "سجّل دخولك بجوجل أو Apple، بلمسة واحدة،"
+    },
+    {
+      "id": "s3",
+      "text": "فيحفظُها لك فقيه،",
+      "caption": "فيحفظها لك فقيه،"
+    },
+    {
+      "id": "s4",
+      "text": "وتجدُها في «مساحتي»، مع كُنَّاشَاتِكَ وملاحظاتِك وسجلِّك.",
+      "caption": "وتجدها في «مساحتي»، مع كُنّاشاتك وملاحظاتك وسجلّك.",
+      "patch_seed": 2024,
+      "patch_tag": null
+    },
+    {
+      "id": "s5",
+      "text": "الحسابُ مجانيّ، ولا نبيعُ بياناتِك، ومن الإعداداتِ تحذفُه متى شئت.",
+      "caption": "الحساب مجاني، ولا نبيع بياناتك، ومن الإعدادات تحذفه متى شئت."
+    }
+  ]
+}

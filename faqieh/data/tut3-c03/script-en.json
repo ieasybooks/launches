@@ -1,0 +1,77 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "the chapter's new lines, one take (scripts/try_take.py), split at the pauses",
+ "clips": [
+  {
+   "id": "lesson_1",
+   "text": "Now let's open the sheikh's result.",
+   "caption": "Now let's open the sheikh's result."
+  },
+  {
+   "id": "lesson_2",
+   "text": "The lesson opens at that same minute. Here's the video, and next to it is the transcript: everything the sheikh says, written out line by line.",
+   "caption": "The lesson opens at that same minute. Here's the video, and next to it is the transcript: everything the sheikh says, written out line by line."
+  },
+  {
+   "id": "lesson_3",
+   "text": "The highlighted line is where we are.",
+   "caption": "The highlighted line is where we are."
+  },
+  {
+   "id": "lesson_4",
+   "text": "Notice how the transcript follows him, and the highlight moves along as he speaks.",
+   "caption": "Notice how the transcript follows him, and the highlight moves along as he speaks."
+  },
+  {
+   "id": "lesson_5",
+   "text": "To hear a particular line, click its time, and the video jumps to it.",
+   "caption": "To hear a particular line, click its time, and the video jumps to it."
+  },
+  {
+   "id": "lesson_6",
+   "text": "If you'd rather just watch, with a bigger video, click Back to watching.",
+   "caption": "If you'd rather just watch, with a bigger video, click Back to watching."
+  },
+  {
+   "id": "lesson_7",
+   "text": "Under the video, Also watch has more lessons you may like.",
+   "caption": "Under the video, Also watch has more lessons you may like."
+  },
+  {
+   "id": "lesson_8",
+   "text": "This lesson is one episode of a series. Its episodes are listed next to the video, with the one we're on highlighted.",
+   "caption": "This lesson is one episode of a series. Its episodes are listed next to the video, with the one we're on highlighted."
+  },
+  {
+   "id": "lesson_9",
+   "text": "To go on to the next episode, click Next.",
+   "caption": "To go on to the next episode, click Next."
+  },
+  {
+   "id": "lesson_10",
+   "text": "This is episode three. From the same list you can open any episode directly, so we go back to ours.",
+   "caption": "This is episode three. From the same list you can open any episode directly, so we go back to ours."
+  },
+  {
+   "id": "lesson_11",
+   "text": "To listen to the audio alone, pause the video first, and an Audio button shows up at its top. Click it.",
+   "caption": "To listen to the audio alone, pause the video first, and an Audio button shows up at its top. Click it."
+  },
+  {
+   "id": "lesson_12",
+   "text": "Then we get the transcript back with Start studying.",
+   "caption": "Then we get the transcript back with Start studying."
+  }
+ ]
+}

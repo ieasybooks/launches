@@ -1,0 +1,42 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "tag": "[speaking quickly]",
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+  "language": "ar"
+ },
+ "take": "one continuous take of every line, split at the pauses (scripts/gen_take.py); the end card's «حمِّله الآن…» is the main film's own recording",
+ "clips": [
+  {
+   "id": "s1",
+   "text": "فوائدُ قصيرة، من دروسِ أهلِ العلم.",
+   "caption": "فوائد قصيرة، من دروس أهل العلم."
+  },
+  {
+   "id": "s2",
+   "text": "ومن كلِّ مقطعٍ، تصلُ إلى دروسِ الشيخِ كاملةً.",
+   "caption": "ومن كل مقطع، تصل إلى دروس الشيخ كاملة."
+  },
+  {
+   "id": "s3",
+   "text": "وبين المقاطع، تذكرةٌ تقرؤها على مَهَل.",
+   "caption": "وبين المقاطع، تذكرة تقرؤها على مهل."
+  },
+  {
+   "id": "s4",
+   "text": "وبعد عشرين دقيقة، ينبِّهُك فقيه أن تتوقّف.",
+   "caption": "وبعد عشرين دقيقة، ينبّهك فقيه أن تتوقّف."
+  },
+  {
+   "id": "s5",
+   "text": "مقاطعُ قصيرة، تحترمُ وقتَك.",
+   "caption": "مقاطع قصيرة، تحترم وقتك."
+  }
+ ]
+}

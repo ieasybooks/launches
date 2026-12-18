@@ -1,0 +1,72 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2024,
+    "tag": "[speaking quickly]",
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+    "language": "en"
+  },
+  "take": "one continuous take of every line, split at the pauses (scripts/gen_take.py). The name is written «فقيه» so the narrator says it natively; captions say Faqieh.",
+  "clips": [
+    {
+      "id": "hook1",
+      "text": "You once heard a scholar explain something, and it stayed with you.",
+      "caption": "You once heard a scholar explain something, and it stayed with you."
+    },
+    {
+      "id": "hook2",
+      "text": "But which lesson was it? And at what minute?",
+      "caption": "But which lesson was it? And at what minute?"
+    },
+    {
+      "id": "turn",
+      "text": "فقيه. Search the lessons and lectures of scholars.",
+      "caption": "Faqieh. Search the lessons and lectures of scholars."
+    },
+    {
+      "id": "search1",
+      "text": "Type what you're looking for…",
+      "caption": "Type what you're looking for…"
+    },
+    {
+      "id": "search2",
+      "text": "فقيه searches inside what the scholars actually said, not just the titles.",
+      "caption": "Faqieh searches inside what the scholars actually said, not just the titles."
+    },
+    {
+      "id": "search3",
+      "text": "And here's the answer: at minute forty-seven, in a lesson over an hour long.",
+      "caption": "And here's the answer: at minute forty-seven, in a lesson over an hour long."
+    },
+    {
+      "id": "scale",
+      "text": "More than two hundred speakers, nearly a million media, and over a hundred thousand transcribed hours you can search.",
+      "caption": "More than two hundred speakers, nearly a million media, and over a hundred thousand transcribed hours you can search."
+    },
+    {
+      "id": "study",
+      "text": "Watch the lessons, write down what you learn, sum it up in your notebook, save the moments that matter, and pick up where you left off.",
+      "caption": "Watch the lessons, write down what you learn, sum it up in your notebook, save the moments that matter, and pick up where you left off."
+    },
+    {
+      "id": "devices",
+      "text": "On the web, iPhone and Android.",
+      "caption": "On the web, iPhone and Android."
+    },
+    {
+      "id": "free",
+      "text": "فقيه is completely free, with no ads.",
+      "caption": "Faqieh is completely free, with no ads."
+    },
+    {
+      "id": "cta",
+      "text": "Download it now, and create your free account.",
+      "caption": "Download it now, and create your free account."
+    }
+  ]
+}

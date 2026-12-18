@@ -1,0 +1,50 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2025,
+    "tag": "[speaking quickly]",
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+    "language": "ar"
+  },
+  "take": "one continuous take of every line, split at the pauses (scripts/gen_take.py); the end card's «فقيه، حمِّله الآن…» is data/cta (2026-12-07)",
+  "clips": [
+    {
+      "id": "s1",
+      "text": "طالبُ العلمِ لا يكتفي بالسَّماع.",
+      "caption": "طالب العلم لا يكتفي بالسماع."
+    },
+    {
+      "id": "s2",
+      "text": "اكتُبْ فائدتَك على السطرِ نفسِه،",
+      "caption": "دوّن فائدتك على السطر الذي قيلت فيه،",
+      "patch_seed": 2024
+    },
+    {
+      "id": "s3",
+      "text": "واحفَظِ الموضعَ لترجِعَ إليه،",
+      "caption": "واحفظ الموضع لترجع إليه،"
+    },
+    {
+      "id": "s4",
+      "text": "ومن «أدواتِ الدرس» افتحْ كُونْنَاشتَك، ولخِّصْ فيها الدرس، فيَحفَظُها فقيه وأنت تكتب.",
+      "caption": "وافتح كُنّاشتك من «أدوات الدرس»، ولخّص فيها الدرس، فتُحفظ وأنت تكتب.",
+      "patch_seed": 2025,
+      "tail_seed": 2026
+    },
+    {
+      "id": "s5",
+      "text": "وتجدُ ذلك كلَّه في «مساحتي»،",
+      "caption": "وتجد ذلك كلّه في «مساحتي»،"
+    },
+    {
+      "id": "s6",
+      "text": "وتتابعُ من حيثُ توقَّفت.",
+      "caption": "وتتابع من حيث توقفت."
+    }
+  ]
+}

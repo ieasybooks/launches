@@ -1,0 +1,42 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "one continuous take per chapter, a calm explaining delivery, split at the pauses (scripts/gen_take.py)",
+ "clips": [
+  {
+   "id": "settings_1",
+   "text": "At the top of the page is the appearance button: click it and the site turns dark, click it again and it's light.",
+   "caption": "At the top of the page is the appearance button: click it and the site turns dark, click it again and it's light."
+  },
+  {
+   "id": "settings_2",
+   "text": "Next to it is the language menu: choose Arabic, and the whole site switches to it. Then we switch it back to English.",
+   "caption": "Next to it is the language menu: choose Arabic, and the whole site switches to it. Then we switch it back to English."
+  },
+  {
+   "id": "settings_3",
+   "text": "Settings, in the sidebar, is where you change your name, email and password. At the bottom of the page you can delete your account, if you ever want to.",
+   "caption": "Settings, in the sidebar, is where you change your name, email and password. At the bottom of the page you can delete your account, if you ever want to."
+  },
+  {
+   "id": "settings_4",
+   "text": "To sign out, open the menu, and click the sign-out button next to your name.",
+   "caption": "To sign out, open the menu, and click the sign-out button next to your name."
+  },
+  {
+   "id": "settings_5",
+   "text": "And if you forget your password when signing in, click Forgot your password?, and you'll get a link to change it.",
+   "caption": "And if you forget your password when signing in, click Forgot your password?, and you'll get a link to change it."
+  }
+ ]
+}

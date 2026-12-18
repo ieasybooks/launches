@@ -1,0 +1,43 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2024,
+    "tag": "[speaking quickly]",
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+    "language": "ar"
+  },
+  "take": "one continuous take of every line, split at the pauses (scripts/gen_take.py); the end card's «فقيه، حمِّله الآن…» is data/cta (2026-12-07)",
+  "clips": [
+    {
+      "id": "s1",
+      "text": "أكثرُ من مئتي متحدّث، ومئتي قناة، وعشرين ألفَ قائمةِ تشغيل،",
+      "caption": "أكثر من مئتي متحدّث، ومئتي قناة، وعشرين ألف قائمة تشغيل،"
+    },
+    {
+      "id": "s2",
+      "text": "ابحثْ فيها:",
+      "caption": "ابحث فيها:",
+      "patch_seed": 2030
+    },
+    {
+      "id": "s3",
+      "text": "عن الشيخِ باسمِه،",
+      "caption": "عن الشيخ باسمه،"
+    },
+    {
+      "id": "s4",
+      "text": "أو عن قناتِه،",
+      "caption": "أو عن قناته،"
+    },
+    {
+      "id": "s5",
+      "text": "أو عن قائمةِ تشغيلٍ بعنوانِها.",
+      "caption": "أو عن قائمة تشغيل بعنوانها."
+    }
+  ]
+}

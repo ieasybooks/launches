@@ -1,0 +1,19 @@
+node_modules
+out/
+tmp/
+__pycache__/
+.env
+.DS_Store
+audio/vo_clean/
+capture/.auth/
+capture/raw/
+capture/preview/
+capture/mcp/rec/private-names.json
+capture/mcp/rec/registered.json
+capture/mcp/scout/
+capture/mcp/takes/
+capture/mcp/takes-raw/
+scripts/asr/.venv/
+# Rebuilt from their committed parts by `npm ci` (scripts/join_parts.mjs): GitHub refuses files over 100 MB.
+public/video/lesson-320680-749.mp4
+public/video/lesson-1767-145.mp4

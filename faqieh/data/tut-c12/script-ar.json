@@ -1,0 +1,44 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2024,
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+    "language": "ar",
+    "tag": "[friendly, explaining step by step]"
+  },
+  "take": "one continuous take per chapter, a calm explaining delivery, split at the pauses (scripts/gen_take.py)",
+  "clips": [
+    {
+      "id": "more_1",
+      "text": "وفي أسفلِ كلِّ صفحةٍ روابطُ مهمة: تطبيقُ فقيه على آيفون وأندرويد، وفي متجرِ آب غاليري من هواوي، تدخلُ إليه بالحسابِ نفسِه.",
+      "caption": "وفي أسفل كل صفحة روابط مهمة: تطبيق فقيه على آيفون وأندرويد، وفي متجر آب غاليري من هواوي، تدخل إليه بالحساب نفسه.",
+      "patch_seed": 2025
+    },
+    {
+      "id": "more_2",
+      "text": "وصفحةُ ربطِ فقيه بالمساعِداتِ الذكية، مثلِ ChatGPT وClaude وGemini، وقد شرحناها في فيديو خاص.",
+      "caption": "وصفحة ربط فقيه بالمساعدات الذكية، مثل ChatGPT وClaude وGemini، وقد شرحناها في فيديو خاص."
+    },
+    {
+      "id": "more_3",
+      "text": "وصفحةُ «تَواصَلْ معنا»، لأيِّ سؤالٍ أو اقتراح.",
+      "caption": "وصفحة «تواصل معنا»، لأي سؤال أو اقتراح.",
+      "patch_seed": 2024
+    },
+    {
+      "id": "close_1",
+      "text": "إذن، تعلّمنا في هذا الفيديو كيف نبحثُ في فقيه، ونفتحُ الدرسَ على دقيقةِ الجواب، ونكتبُ ما نستفيدُه ونحفظُه، ثم نجدُه في «مساحتي».",
+      "caption": "إذن، تعلمنا في هذا الفيديو كيف نبحث في فقيه، ونفتح الدرس على دقيقة الجواب، ونكتب ما نستفيده ونحفظه، ثم نجده في «مساحتي»."
+    },
+    {
+      "id": "close_2",
+      "text": "نسألُ اللهَ أن ينفعَ به. والسلامُ عليكم ورحمةُ الله.",
+      "caption": "نسأل الله أن ينفع به. والسلام عليكم ورحمة الله."
+    }
+  ]
+}

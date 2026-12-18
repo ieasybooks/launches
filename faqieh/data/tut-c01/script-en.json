@@ -1,0 +1,42 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "one continuous take per chapter, a calm explaining delivery, split at the pauses (scripts/gen_take.py)",
+ "clips": [
+  {
+   "id": "home_1",
+   "text": "This is the home page. At the top is the search box. It's the heart of the site, and we'll come back to it in a moment.",
+   "caption": "This is the home page. At the top is the search box. It's the heart of the site, and we'll come back to it in a moment."
+  },
+  {
+   "id": "home_2",
+   "text": "Further down are the speakers, Shorts, and then trending, featured and new content.",
+   "caption": "Further down are the speakers, Shorts, and then trending, featured and new content."
+  },
+  {
+   "id": "home_3",
+   "text": "Back at the top, on the side of the page, there's a bar with the site's sections.",
+   "caption": "Back at the top, on the side of the page, there's a bar with the site's sections."
+  },
+  {
+   "id": "home_4",
+   "text": "Click the menu button at its top, and their names appear: Home, Search, Speakers, Channels and Playlists.",
+   "caption": "Click the menu button at its top, and their names appear: Home, Search, Speakers, Channels and Playlists."
+  },
+  {
+   "id": "home_5",
+   "text": "Click it again to close it.",
+   "caption": "Click it again to close it."
+  }
+ ]
+}

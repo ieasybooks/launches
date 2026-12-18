@@ -1,0 +1,57 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "the chapter's new lines, one take (scripts/try_take.py), split at the pauses",
+ "clips": [
+  {
+   "id": "people_1",
+   "text": "We liked what the sheikh said, and we want more of his lessons. Open Speakers from the sidebar, and type his name in the search.",
+   "caption": "We liked what the sheikh said, and we want more of his lessons. Open Speakers from the sidebar, and type his name in the search."
+  },
+  {
+   "id": "people_2",
+   "text": "Then open his page. It has tabs for his media, his Shorts and his playlists.",
+   "caption": "Then open his page. It has tabs for his media, his Shorts and his playlists."
+  },
+  {
+   "id": "people_3",
+   "text": "Open the search at the top of the page. Notice the site has put the sheikh's name under Searching within. Let's search his lessons for focus in prayer.",
+   "caption": "Open the search at the top of the page. Notice the site has put the sheikh's name under Searching within. Let's search his lessons for focus in prayer."
+  },
+  {
+   "id": "people_4",
+   "text": "Only his results show up. Let's close the search and click Favorite, and he moves to the top of the speakers list.",
+   "caption": "Only his results show up. Let's close the search and click Favorite, and he moves to the top of the speakers list."
+  },
+  {
+   "id": "people_5",
+   "text": "Channels work like speakers: search for the channel, open its page, and add it to your favorites.",
+   "caption": "Channels work like speakers: search for the channel, open its page, and add it to your favorites."
+  },
+  {
+   "id": "people_5b",
+   "text": "The search at the top of its page is limited to it too. Let's type: prayer.",
+   "caption": "The search at the top of its page is limited to it too. Let's type: prayer."
+  },
+  {
+   "id": "people_6",
+   "text": "In Playlists, you find a series by its title, and open it.",
+   "caption": "In Playlists, you find a series by its title, and open it."
+  },
+  {
+   "id": "people_6b",
+   "text": "From the top of its page you search its episodes only. Let's type: connection.",
+   "caption": "From the top of its page you search its episodes only. Let's type: connection."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "one continuous take per chapter, a calm explaining delivery, split at the pauses (scripts/gen_take.py)",
+ "clips": [
+  {
+   "id": "more_1",
+   "text": "At the bottom of every page there are some useful links: the فقيه app for iPhone and Android, and on Huawei's AppGallery, where you sign in with the same account.",
+   "caption": "At the bottom of every page there are some useful links: the فقيه app for iPhone and Android, and on Huawei's AppGallery, where you sign in with the same account."
+  },
+  {
+   "id": "more_2",
+   "text": "A page on connecting فقيه to AI assistants like ChatGPT, Claude and Gemini, which we covered in a separate video.",
+   "caption": "A page on connecting فقيه to AI assistants like ChatGPT, Claude and Gemini, which we covered in a separate video."
+  },
+  {
+   "id": "more_3",
+   "text": "And Contact us, for any question or suggestion.",
+   "caption": "And Contact us, for any question or suggestion."
+  },
+  {
+   "id": "close_1",
+   "text": "So, in this video we learned how to search فقيه, open a lesson at the minute of the answer, write down and save what we learn, and find it all again in My space.",
+   "caption": "So, in this video we learned how to search فقيه, open a lesson at the minute of the answer, write down and save what we learn, and find it all again in My space."
+  },
+  {
+   "id": "close_2",
+   "text": "We hope you find it useful. Assalamu alaikum.",
+   "caption": "We hope you find it useful. Assalamu alaikum."
+  }
+ ]
+}

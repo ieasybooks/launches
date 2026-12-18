@@ -1,0 +1,37 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "one continuous take per chapter, a calm explaining delivery, split at the pauses (scripts/gen_take.py)",
+ "clips": [
+  {
+   "id": "open_1",
+   "text": "Assalamu alaikum. In this video, we'll go through the فقيه website together, step by step.",
+   "caption": "Assalamu alaikum. In this video, we'll go through the فقيه website together, step by step."
+  },
+  {
+   "id": "open_2",
+   "text": "فقيه searches what scholars said inside their lessons and lectures. You ask it a question, and it takes you to the minute where a sheikh talks about it.",
+   "caption": "فقيه searches what scholars said inside their lessons and lectures. You ask it a question, and it takes you to the minute where a sheikh talks about it."
+  },
+  {
+   "id": "open_3",
+   "text": "We'll search for a question, open the lesson and hear the answer, then make an account to keep notes, and after that we'll go through the rest of the site's tools and settings.",
+   "caption": "We'll search for a question, open the lesson and hear the answer, then make an account to keep notes, and after that we'll go through the rest of the site's tools and settings."
+  },
+  {
+   "id": "open_4",
+   "text": "All you need is a browser on your computer. Type in the site's address: فقيه dot com.",
+   "caption": "All you need is a browser on your computer. Type in the site's address: فقيه dot com."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2024,
+    "tag": "[speaking quickly]",
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+    "language": "ar"
+  },
+  "take": "one continuous take of every line, split at the pauses (scripts/gen_take.py); the end card's «فقيه، حمِّله الآن…» is data/cta",
+  "clips": [
+    {
+      "id": "s1",
+      "text": "ما اسمُ درسِ الأمس؟",
+      "caption": "ما اسم درس الأمس؟"
+    },
+    {
+      "id": "s2",
+      "text": "افتحْ «مساحتي»، ثم «السجل»:",
+      "caption": "افتح «مساحتي»، ثم «السجل»:"
+    },
+    {
+      "id": "s3",
+      "text": "تجدُ فيه دروسَك كلَّها، باليومِ والساعة، وأين توقَّفت.",
+      "caption": "تجد فيه دروسك كلها، باليوم والساعة، وأين توقفت.",
+      "patch_seed": 2028
+    },
+    {
+      "id": "s4",
+      "text": "احذفْ منه ما شئت،",
+      "caption": "احذف منه ما شئت،"
+    },
+    {
+      "id": "s5",
+      "text": "واضغطْ درسَك، فيُكمِلُ من حيثُ توقَّفت.",
+      "caption": "واضغط درسك، فيُكمل من حيث توقفت."
+    }
+  ]
+}

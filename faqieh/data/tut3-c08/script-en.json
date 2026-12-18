@@ -1,0 +1,32 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "the chapter's new lines, one take (scripts/try_take.py), split at the pauses",
+ "clips": [
+  {
+   "id": "shorts_1",
+   "text": "Back on the home page, let's watch some Shorts from scholars' lessons. Let's open one.",
+   "caption": "Back on the home page, let's watch some Shorts from scholars' lessons. Let's open one."
+  },
+  {
+   "id": "shorts_2",
+   "text": "Move to the next one with this arrow, or with the arrow key on your keyboard.",
+   "caption": "Move to the next one with this arrow, or with the arrow key on your keyboard."
+  },
+  {
+   "id": "shorts_3",
+   "text": "Click a short's title to open its own page.",
+   "caption": "Click a short's title to open its own page."
+  }
+ ]
+}

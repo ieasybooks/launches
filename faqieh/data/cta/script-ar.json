@@ -1,0 +1,22 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "tag": "[speaking quickly]",
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+  "language": "ar"
+ },
+ "take": "the feature films' end card (2026-12-07, owner: «فقيه» before «حمِّله الآن»), one line, used by films 1–7",
+ "clips": [
+  {
+   "id": "cta",
+   "text": "فقيه… حمِّله الآن، وأنشئ حسابَك المجاني.",
+   "caption": "فقيه… حمّله الآن، وأنشئ حسابك المجاني."
+  }
+ ]
+}

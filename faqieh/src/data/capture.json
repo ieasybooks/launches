@@ -1,0 +1,241 @@
+{
+ "home-desktop": {
+  "src": "capture/home-desktop.png",
+  "px": [
+   4320,
+   2700
+  ]
+ },
+ "search-empty-desktop": {
+  "src": "capture/search-empty-desktop.png",
+  "px": [
+   4320,
+   2700
+  ],
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "scale": 3,
+  "boxes": {
+   "input": {
+    "x": 77,
+    "y": 133,
+    "w": 1135,
+    "h": 24
+   }
+  },
+  "inputFill": "#eeeeee"
+ },
+ "search-desktop": {
+  "src": "capture/search-desktop.png",
+  "px": [
+   4320,
+   2700
+  ],
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "scale": 3,
+  "boxes": {
+   "input": {
+    "x": 77,
+    "y": 133,
+    "w": 1135,
+    "h": 24
+   },
+   "hit": {
+    "x": 85.09375,
+    "y": 417.171875,
+    "w": 1063.90625,
+    "h": 19
+   },
+   "firstHit": {
+    "x": 1161,
+    "y": 290,
+    "w": 96,
+    "h": 54
+   }
+  },
+  "inputFill": "#eeeeee"
+ },
+ "media-4748-desktop": {
+  "src": "capture/media-4748-desktop.png",
+  "px": [
+   4320,
+   2700
+  ],
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "scale": 3,
+  "boxes": {
+   "active": {
+    "x": 73,
+    "y": 240.0625,
+    "w": 444.796875,
+    "h": 78.78125
+   },
+   "activeText": {
+    "x": 115,
+    "y": 250.0625,
+    "w": 344.796875,
+    "h": 58.78125
+   },
+   "panel": {
+    "x": 61,
+    "y": 166,
+    "w": 468.796875,
+    "h": 350.234375
+   },
+   "comments": {
+    "x": 1151,
+    "y": 654.234375,
+    "w": 59,
+    "h": 28
+   }
+  }
+ },
+ "media-notes-desktop": {
+  "src": "capture/media-notes-desktop.png",
+  "px": [
+   4320,
+   2700
+  ]
+ },
+ "media-bookmarks-desktop": {
+  "src": "capture/media-bookmarks-desktop.png",
+  "px": [
+   4320,
+   2700
+  ]
+ },
+ "media-notebook-desktop": {
+  "src": "capture/media-notebook-desktop.png",
+  "px": [
+   4320,
+   2700
+  ]
+ },
+ "media-audio-clip-desktop": {
+  "src": "capture/media-audio-clip-desktop.png",
+  "px": [
+   4320,
+   2700
+  ]
+ },
+ "ios-home": {
+  "src": "capture/ios-home.png",
+  "px": [
+   1206,
+   2622
+  ]
+ },
+ "ios-search": {
+  "src": "capture/ios-search.png",
+  "px": [
+   1206,
+   2622
+  ]
+ },
+ "ios-media": {
+  "src": "capture/ios-media.png",
+  "px": [
+   1206,
+   2622
+  ]
+ },
+ "ios-myspace": {
+  "src": "capture/ios-myspace.png",
+  "px": [
+   1206,
+   2622
+  ]
+ },
+ "android-home": {
+  "src": "capture/android-home.png",
+  "px": [
+   1080,
+   2400
+  ]
+ },
+ "android-search": {
+  "src": "capture/android-search.png",
+  "px": [
+   1080,
+   2400
+  ]
+ },
+ "android-media": {
+  "src": "capture/android-media.png",
+  "px": [
+   1080,
+   2400
+  ]
+ },
+ "android-myspace": {
+  "src": "capture/android-myspace.png",
+  "px": [
+   1080,
+   2400
+  ]
+ },
+ "ios-media-en": {
+  "src": "capture/ios-media-en.png",
+  "px": [
+   1206,
+   2622
+  ]
+ },
+ "android-media-en": {
+  "src": "capture/android-media-en.png",
+  "px": [
+   1080,
+   2400
+  ]
+ },
+ "ios-m-media": {
+  "src": "capture/ios-m-media.png",
+  "px": [
+   1206,
+   2622
+  ]
+ },
+ "android-m-media": {
+  "src": "capture/android-m-media.png",
+  "px": [
+   1080,
+   2400
+  ]
+ },
+ "android-m-playing": {
+  "src": "capture/android-m-playing.png",
+  "px": [
+   1080,
+   2400
+  ]
+ },
+ "android-m-lock": {
+  "src": "capture/android-m-lock.png",
+  "px": [
+   1080,
+   2400
+  ]
+ },
+ "android-m-clip": {
+  "src": "capture/android-m-clip.png",
+  "px": [
+   1080,
+   2400
+  ]
+ },
+ "android-m-share": {
+  "src": "capture/android-m-share.png",
+  "px": [
+   1080,
+   2400
+  ]
+ }
+}

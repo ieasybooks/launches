@@ -1,0 +1,10 @@
+{
+ "s4": {
+  "about": "New UI (2026-12-06): the filters, then the order, each its own beat.",
+  "ar": ["ورتبها"]
+ },
+ "s6": {
+  "about": "New UI (2026-12-06): one beat for each kind of result, so each tab is tapped in its own pause.",
+  "ar": ["والمواد", "وقوائم", "والمتحدثين", "والقنوات"]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "one continuous take per chapter, a calm explaining delivery, split at the pauses (scripts/gen_take.py)",
+ "clips": [
+  {
+   "id": "search_1",
+   "text": "Let's start with search. Say we want to know how to have more focus in our prayer.",
+   "caption": "Let's start with search. Say we want to know how to have more focus in our prayer."
+  },
+  {
+   "id": "search_2",
+   "text": "We click the search box. The lessons are in Arabic, so we type the question in Arabic.",
+   "caption": "We click the search box. The lessons are in Arabic, so we type the question in Arabic."
+  },
+  {
+   "id": "search_3",
+   "text": "And here are the results. Each one is a passage from a lesson where a scholar talks about our question.",
+   "caption": "And here are the results. Each one is a passage from a lesson where a scholar talks about our question."
+  },
+  {
+   "id": "search_4",
+   "text": "We can read what he said, with its time in the lesson at the start, and the lesson's title and the sheikh's name below.",
+   "caption": "We can read what he said, with its time in the lesson at the start, and the lesson's title and the sheikh's name below."
+  },
+  {
+   "id": "search_5",
+   "text": "This one is from Sheikh Mansour Al-Ghamdi, and it answers our question directly. We'll open it in a moment.",
+   "caption": "This one is from Sheikh Mansour Al-Ghamdi, and it answers our question directly. We'll open it in a moment."
+  },
+  {
+   "id": "search_6",
+   "text": "But first, let's look at the rest of the search page. At the top there are tabs. Transcripts is what we're seeing now: what was said inside the lessons.",
+   "caption": "But first, let's look at the rest of the search page. At the top there are tabs. Transcripts is what we're seeing now: what was said inside the lessons."
+  },
+  {
+   "id": "search_7",
+   "text": "Media lists lessons whose titles have the words of our question.",
+   "caption": "Media lists lessons whose titles have the words of our question."
+  },
+  {
+   "id": "search_8",
+   "text": "Next to it are Playlists, Speakers and Channels, searched the same way. Let's go back to Transcripts.",
+   "caption": "Next to it are Playlists, Speakers and Channels, searched the same way. Let's go back to Transcripts."
+  },
+  {
+   "id": "search_9",
+   "text": "When there are lots of results, narrow them down with the Filters button. We open Speaker, type the sheikh's name, and pick him.",
+   "caption": "When there are lots of results, narrow them down with the Filters button. We open Speaker, type the sheikh's name, and pick him."
+  },
+  {
+   "id": "search_10",
+   "text": "Now only his results are left. In the same way, you can filter by channel, by playlist, by the lesson's duration, or by its publication date.",
+   "caption": "Now only his results are left. In the same way, you can filter by channel, by playlist, by the lesson's duration, or by its publication date."
+  },
+  {
+   "id": "search_11",
+   "text": "Let's close the filters. The sort button sets the order: by relevance, newest, oldest, or by length.",
+   "caption": "Let's close the filters. The sort button sets the order: by relevance, newest, oldest, or by length."
+  },
+  {
+   "id": "search_12",
+   "text": "And Download results saves all the results in an Excel file.",
+   "caption": "And Download results saves all the results in an Excel file."
+  },
+  {
+   "id": "search_13",
+   "text": "There it is, downloaded, as you can see at the top of the browser.",
+   "caption": "There it is, downloaded, as you can see at the top of the browser."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2024,
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+    "language": "ar",
+    "tag": "[friendly, explaining step by step]"
+  },
+  "take": "one continuous take per chapter, a calm explaining delivery, split at the pauses (scripts/gen_take.py)",
+  "clips": [
+    {
+      "id": "series_1",
+      "text": "هذا الدرسُ حلقةٌ من سلسلةٍ اسمُها: برنامج وتزوَّدوا. نفتحُ تبويبَ «قائمة التشغيل»، فنرى حلقاتِها كلَّها، والحلقةُ التي نحن فيها مظلَّلة.",
+      "caption": "هذا الدرس حلقة من سلسلة اسمها: برنامج وتزودوا. نفتح تبويب «قائمة التشغيل»، فنرى حلقاتها كلها، والحلقة التي نحن فيها مظللة."
+    },
+    {
+      "id": "series_2",
+      "text": "ولكي نَنْتَقِلَ إلى الحلقةِ التالية، نضغطُ «التالي».",
+      "caption": "ولكي ننتقل إلى الحلقة التالية، نضغط «التالي».",
+      "patch_seed": 2025
+    },
+    {
+      "id": "series_3",
+      "text": "وفي أسفلِ الصفحةِ قسمُ «شاهد أيضًا»، فيه دروسٌ أخرى للشيخ.",
+      "caption": "وفي أسفل الصفحة قسم «شاهد أيضا»، فيه دروس أخرى للشيخ."
+    }
+  ]
+}

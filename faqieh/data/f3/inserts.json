@@ -1,0 +1,22 @@
+{
+ "sheikh": {
+  "source": "public/audio/source/suqayr-272560-2903.wav",
+  "about": "Sheikh سامي بن محمد الصقير, «اللقاء الشهري… كتاب منهج السالكين (17)» (faqieh.com media 272560), 48:23.40–48:30.20 of the lesson's hosted audio (YouTube runs 0.0354 s ahead of it).",
+  "language": "ara",
+  "lufs": -23.0,
+  "captions": {
+   "ar": "ولهذا قيل: العلمُ صيدٌ، والكتابةُ قيدُه.",
+   "en": ""
+  }
+ },
+ "resume": {
+  "source": "public/audio/source/suqayr-272560-2911.wav",
+  "about": "The same lesson resumed where it was left (272560), 48:30.55–48:33.80 of the hosted audio: the line after his first words.",
+  "language": "ara",
+  "lufs": -23.0,
+  "captions": {
+   "ar": "قيّد صيودك بالحبال الواثقة.",
+   "en": ""
+  }
+ }
+}

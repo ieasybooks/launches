@@ -1,0 +1,141 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en"
+ },
+ "take": "one continuous take, normal delivery (owner 2026-12-09: normal, not quick), split at the pauses (scripts/gen_take.py)",
+ "clips": [
+  {
+   "id": "hook",
+   "text": "Ask your AI assistant, and it answers from scholars' lessons, with a link to the very minute.",
+   "caption": "Ask your AI assistant, and it answers from scholars' lessons, with a link to the very minute."
+  },
+  {
+   "id": "intro",
+   "text": "In this video, we connect three AI assistants to فقيه, step by step.",
+   "caption": "In this video, we connect three AI assistants to Faqieh, step by step."
+  },
+  {
+   "id": "link",
+   "text": "All you need is one link. Open the AI assistants page on the فقيه website, and copy the connection link.",
+   "caption": "All you need is one link. Open the AI assistants page on the Faqieh website, and copy the connection link."
+  },
+  {
+   "id": "gpt_1",
+   "text": "Let's start with ChatGPT on the web. Open Plugins in the sidebar.",
+   "caption": "Let's start with ChatGPT on the web. Open Plugins in the sidebar."
+  },
+  {
+   "id": "gpt_2",
+   "text": "Click Add, then choose Add custom MCP server.",
+   "caption": "Click Add, then choose Add custom MCP server."
+  },
+  {
+   "id": "gpt_3",
+   "text": "Type the name: فقيه. The description is optional.",
+   "caption": "Type the name: Faqieh. The description is optional."
+  },
+  {
+   "id": "gpt_4",
+   "text": "In Connection, paste the link you copied.",
+   "caption": "In Connection, paste the link you copied."
+  },
+  {
+   "id": "gpt_5",
+   "text": "Under Authentication, choose No authentication. No account is needed.",
+   "caption": "Under Authentication, choose No authentication. No account is needed."
+  },
+  {
+   "id": "gpt_6",
+   "text": "Tick, I understand and want to continue, then click Create as a plugin.",
+   "caption": "Tick “I understand and want to continue”, then click Create as a plugin."
+  },
+  {
+   "id": "gpt_7",
+   "text": "Finally, click Connect فقيه.",
+   "caption": "Finally, click Connect Faqieh."
+  },
+  {
+   "id": "claude_1",
+   "text": "In Claude, open Plugins in the sidebar.",
+   "caption": "In Claude, open Plugins in the sidebar."
+  },
+  {
+   "id": "claude_2",
+   "text": "Click Add, then choose Add custom connector.",
+   "caption": "Click Add, then choose Add custom connector."
+  },
+  {
+   "id": "claude_3",
+   "text": "Paste the link as the server URL, then click Continue.",
+   "caption": "Paste the link as the server URL, then click Continue."
+  },
+  {
+   "id": "claude_4",
+   "text": "Claude fills in the name, and sees that no sign-in is needed. Click Add, and you're done.",
+   "caption": "Claude fills in the name, and sees that no sign-in is needed. Click Add, and you're done."
+  },
+  {
+   "id": "gemini_1",
+   "text": "In Gemini, open Customize in the sidebar, then Connectors.",
+   "caption": "In Gemini, open Customize in the sidebar, then Connectors."
+  },
+  {
+   "id": "gemini_2",
+   "text": "Click Custom, paste the link, then click Next.",
+   "caption": "Click Custom, paste the link, then click Next."
+  },
+  {
+   "id": "gemini_3",
+   "text": "Tick the box to accept, then click Connect.",
+   "caption": "Tick the box to accept, then click Connect."
+  },
+  {
+   "id": "gemini_4",
+   "text": "Gemini fills in the name and logo, so click Connect once more.",
+   "caption": "Gemini fills in the name and logo, so click Connect once more."
+  },
+  {
+   "id": "tips",
+   "text": "Can't find these options? The AI assistants page on the فقيه website lists what each assistant needs.",
+   "caption": "Can't find these options? The AI assistants page on the Faqieh website lists what each assistant needs."
+  },
+  {
+   "id": "ask_1",
+   "text": "Now let's ask. In ChatGPT and Gemini, type at, then pick فقيه from the list.",
+   "caption": "Now let's ask. In ChatGPT and Gemini, type @, then pick Faqieh from the list."
+  },
+  {
+   "id": "ask_2",
+   "text": "In Claude, just mention فقيه in your question: is there zakat on gold jewellery that's worn?",
+   "caption": "In Claude, just mention Faqieh in your question: is there zakat on gold jewellery that's worn?"
+  },
+  {
+   "id": "answer_1",
+   "text": "The assistant searches what the scholars actually said,",
+   "caption": "The assistant searches what the scholars actually said,"
+  },
+  {
+   "id": "answer_2",
+   "text": "then answers, naming the scholar and the lesson, with a link to the moment.",
+   "caption": "then answers, naming the scholar and the lesson, with a link to the moment."
+  },
+  {
+   "id": "open",
+   "text": "Open the link, and hear the answer from the scholar himself.",
+   "caption": "Open the link, and hear the answer from the scholar himself."
+  },
+  {
+   "id": "cta",
+   "text": "Connect your assistant to فقيه today. It's free, and no account is needed.",
+   "caption": "Connect your assistant to Faqieh today. It's free, and no account is needed."
+  }
+ ]
+}

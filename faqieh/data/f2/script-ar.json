@@ -1,0 +1,44 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2024,
+    "tag": "[speaking quickly]",
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Modern Standard Arabic)",
+    "language": "ar"
+  },
+  "take": "one continuous take of every line, split at the pauses (scripts/gen_take.py); the end card's «فقيه، حمِّله الآن…» is data/cta (2026-12-07)",
+  "clips": [
+    {
+      "id": "s1",
+      "text": "دَرْسٌ طولُه ساعتان، وتبحثُ فيه عن جملةٍ واحدة.",
+      "caption": "درسٌ طوله ساعتان، وتبحث فيه عن جملة واحدة."
+    },
+    {
+      "id": "s2",
+      "text": "اضغطْ «ابدأ الدراسة» لتفتحَ التفريغ، واكتُبْ كلمةً من الجملةِ،",
+      "caption": "اضغط «ابدأ الدراسة» لتفتح التفريغ، واكتب كلمة من الجملة،",
+      "patch_seed": 2027
+    },
+    {
+      "id": "s3",
+      "text": "فَيُرِيكَ فَقِيهٌ كُلَّ مَوْضِعٍ قِيلَتْ فِيهِ.",
+      "caption": "فيُريك فقيه كلّ موضع قيلت فيه.",
+      "patch_seed": 2025
+    },
+    {
+      "id": "s4",
+      "text": "اضغطْ على الوقت، واسمَعْها من الشيخِ نفسِه.",
+      "caption": "اضغط على الوقت، واسمعها من الشيخ نفسه."
+    },
+    {
+      "id": "s5",
+      "text": "انسَخْ منه ما تشاء، أو افتحْ «أدواتِ الدرس» ونزِّلْه كاملًا.",
+      "caption": "انسخ منه ما تشاء، أو افتح «أدوات الدرس» ونزّله كاملًا."
+    }
+  ]
+}

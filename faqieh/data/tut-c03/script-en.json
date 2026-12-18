@@ -1,0 +1,67 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "one continuous take per chapter, a calm explaining delivery, split at the pauses (scripts/gen_take.py)",
+ "clips": [
+  {
+   "id": "lesson_1",
+   "text": "Now let's open the sheikh's result.",
+   "caption": "Now let's open the sheikh's result."
+  },
+  {
+   "id": "lesson_2",
+   "text": "The lesson opens at that same minute. Here's the video, and next to it is the transcript: everything the sheikh says, written out line by line.",
+   "caption": "The lesson opens at that same minute. Here's the video, and next to it is the transcript: everything the sheikh says, written out line by line."
+  },
+  {
+   "id": "lesson_3",
+   "text": "The highlighted line is where we are. Let's play the video and listen.",
+   "caption": "The highlighted line is where we are. Let's play the video and listen."
+  },
+  {
+   "id": "lesson_4",
+   "text": "Notice how the transcript follows him, and the highlight moves along as he speaks.",
+   "caption": "Notice how the transcript follows him, and the highlight moves along as he speaks."
+  },
+  {
+   "id": "lesson_5",
+   "text": "To hear a particular line, click its time, and the video jumps to it.",
+   "caption": "To hear a particular line, click its time, and the video jumps to it."
+  },
+  {
+   "id": "lesson_6",
+   "text": "Above the transcript there's a search box that searches just this lesson. Let's type in the Arabic word for connection.",
+   "caption": "Above the transcript there's a search box that searches just this lesson. Let's type in the Arabic word for connection."
+  },
+  {
+   "id": "lesson_7",
+   "text": "It shows the lines with that word. Let's click this line's time and listen.",
+   "caption": "It shows the lines with that word. Let's click this line's time and listen."
+  },
+  {
+   "id": "lesson_8",
+   "text": "If you'd rather just watch, with a bigger video, click Back to watching.",
+   "caption": "If you'd rather just watch, with a bigger video, click Back to watching."
+  },
+  {
+   "id": "lesson_9",
+   "text": "And if you only want the audio, pause the video first, and an Audio button shows up at its top. Click it.",
+   "caption": "And if you only want the audio, pause the video first, and an Audio button shows up at its top. Click it."
+  },
+  {
+   "id": "lesson_10",
+   "text": "To get the transcript back, click Start studying.",
+   "caption": "To get the transcript back, click Start studying."
+  }
+ ]
+}

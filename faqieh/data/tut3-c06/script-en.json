@@ -1,0 +1,77 @@
+{
+ "voice": {
+  "id": "rPNcQ53R703tTmtue1AT",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8
+  },
+  "seed": 2024,
+  "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+  "language": "en",
+  "tag": "[friendly, explaining step by step]"
+ },
+ "take": "the chapter's new lines, one take (scripts/try_take.py), split at the pauses",
+ "clips": [
+  {
+   "id": "study_2",
+   "text": "We write down what we took from this line,",
+   "caption": "We write down what we took from this line,"
+  },
+  {
+   "id": "study_3",
+   "text": "and click Save.",
+   "caption": "and click Save."
+  },
+  {
+   "id": "study_4",
+   "text": "The note is saved to our account. To save the line itself, so you can come back to it later, open its menu and choose Save.",
+   "caption": "The note is saved to our account. To save the line itself, so you can come back to it later, open its menu and choose Save."
+  },
+  {
+   "id": "study_5",
+   "text": "At the top of the panel there are tabs. Notes has the note we wrote, and Bookmarks has the line we saved.",
+   "caption": "At the top of the panel there are tabs. Notes has the note we wrote, and Bookmarks has the line we saved."
+  },
+  {
+   "id": "study_5b",
+   "text": "And the Notebook is where you write a summary of the whole lesson.",
+   "caption": "And the Notebook is where you write a summary of the whole lesson."
+  },
+  {
+   "id": "study_6",
+   "text": "We type a title, turn what follows into a bulleted list, and write down what we learned.",
+   "caption": "We type a title, turn what follows into a bulleted list, and write down what we learned."
+  },
+  {
+   "id": "study_7",
+   "text": "There's no save button: the notebook saves itself as we type.",
+   "caption": "There's no save button: the notebook saves itself as we type."
+  },
+  {
+   "id": "study_8",
+   "text": "Now that we're signed in, there's a new button at the bottom of the panel.",
+   "caption": "Now that we're signed in, there's a new button at the bottom of the panel."
+  },
+  {
+   "id": "study_9",
+   "text": "Click it to mark the lesson as watched. If you clicked it by mistake, click it again to undo it.",
+   "caption": "Click it to mark the lesson as watched. If you clicked it by mistake, click it again to undo it."
+  },
+  {
+   "id": "menu_1",
+   "text": "Notice too that the sidebar has new sections. Let's open the menu to see their names: My space, and under it Notebooks, Notes, Bookmarks and History.",
+   "caption": "Notice too that the sidebar has new sections. Let's open the menu to see their names: My space, and under it Notebooks, Notes, Bookmarks and History."
+  },
+  {
+   "id": "menu_2",
+   "text": "We can fold them away with this arrow next to My space. The bar gets shorter, and the sections after it come into view: Speakers, Channels, Playlists and Shorts.",
+   "caption": "We can fold them away with this arrow next to My space. The bar gets shorter, and the sections after it come into view: Speakers, Channels, Playlists and Shorts."
+  },
+  {
+   "id": "menu_3",
+   "text": "Let's close the menu.",
+   "caption": "Let's close the menu."
+  }
+ ]
+}

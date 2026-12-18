@@ -1,0 +1,684 @@
+{
+ "chapters": {
+  "c00": [
+   "المقدمة",
+   "Introduction"
+  ],
+  "c01": [
+   "الصفحة الرئيسية",
+   "The home page"
+  ],
+  "c02": [
+   "البحث",
+   "Search"
+  ],
+  "c03": [
+   "الدرس",
+   "The lesson"
+  ],
+  "c04": [
+   "أدوات الدرس",
+   "Lesson tools"
+  ],
+  "c05": [
+   "إنشاء حساب",
+   "Making an account"
+  ],
+  "c06": [
+   "أدوات الدراسة",
+   "Study tools"
+  ],
+  "c07": [
+   "المتحدثون والقنوات وقوائم التشغيل",
+   "Speakers, channels and playlists"
+  ],
+  "c08": [
+   "المقاطع القصيرة",
+   "Shorts"
+  ],
+  "c09": [
+   "مساحتي",
+   "My space"
+  ],
+  "c10": [
+   "المظهر واللغة",
+   "Look and language"
+  ],
+  "c11": [
+   "روابط مهمة",
+   "Useful links"
+  ]
+ },
+ "lines": [
+  {
+   "chapter": "c00",
+   "id": "open_1",
+   "ar": "السلامُ عليكم ورحمةُ الله. في هذا الفيديو نتعرّفُ معًا على موقعِ فقيه، ونستخدمُه خطوةً خطوة.",
+   "en": "Assalamu alaikum. In this video, we'll go through the فقيه website together, step by step.",
+   "reuse_ar": "tut-c00:open_1"
+  },
+  {
+   "chapter": "c00",
+   "id": "open_2",
+   "ar": "فقيه: موقعٌ يبحثُ في كلامِ العلماءِ داخلَ دروسِهم ومحاضراتِهم. تسألُه سؤالًا، فيوصِلُك إلى الدقيقةِ التي تكلّمَ فيها الشيخُ عنه.",
+   "en": "فقيه searches what scholars said inside their lessons and lectures. You ask it a question, and it takes you to the minute where a sheikh talks about it.",
+   "reuse_ar": "tut-c00:open_2"
+  },
+  {
+   "chapter": "c00",
+   "id": "open_3",
+   "ar": "سنبحثُ عن سؤال، ثم نفتحُ الدرسَ ونستمعُ إلى الجواب. بعدَ ذلك نجرّبُ أدواتِ الدرس، ونُنشئُ حسابًا لنحفظَ ملاحظاتِنا، ثم نمرُّ على بقيةِ أقسامِ الموقع.",
+   "en": "We'll search for a question, then open the lesson and hear the answer. After that we'll try the lesson's tools, make an account to keep our notes, and go through the rest of the site.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c00",
+   "id": "open_4",
+   "ar": "كلُّ ما تحتاجُه متصفّحٌ على حاسوبِك، تكتبُ فيه عنوانَ الموقع: فقيه دوت كوم.",
+   "en": "All you need is a browser on your computer. Type in the site's address: فقيه dot com.",
+   "reuse_ar": "tut-c00:open_4"
+  },
+  {
+   "chapter": "c01",
+   "id": "home_1",
+   "ar": "هذه هي الصفحةُ الرئيسية. في أعلاها مربعُ البحث، وهو أهمُّ ما في الموقع، وسنعودُ إليه بعد قليل.",
+   "en": "This is the home page. At the top is the search box. It's the heart of the site, and we'll come back to it in a moment.",
+   "reuse_ar": "tut-c01:home_1"
+  },
+  {
+   "chapter": "c01",
+   "id": "home_2",
+   "ar": "ننزلُ في الصفحة، فنجدُ المتحدِّثين، والمقاطعَ القصيرة، ثم المحتوى الرائجَ والمميَّزَ والجديد.",
+   "en": "Further down are the speakers, Shorts, and then trending, featured and new content.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c01",
+   "id": "home_3",
+   "ar": "نصعدُ الآن إلى الأعلى. على جانبِ الصفحةِ شريطٌ فيه أقسامُ الموقع.",
+   "en": "Back at the top, on the side of the page, there's a bar with the site's sections.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c01",
+   "id": "home_4",
+   "ar": "نضغطُ زرَّ القائمةِ في أعلاه، فتظهرُ أسماؤها: الرئيسية، والبحث، والمتحدِّثون، والقنوات، وقوائمُ التشغيل.",
+   "en": "Click the menu button at its top, and their names appear: Home, Search, Speakers, Channels and Playlists.",
+   "reuse_ar": "tut-c01:home_4"
+  },
+  {
+   "chapter": "c01",
+   "id": "home_5",
+   "ar": "نضغطُه مرةً أخرى لنُغلقَها.",
+   "en": "Click it again to close it.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c02",
+   "id": "search_1",
+   "ar": "لنبدأْ بالبحث. لنفترضْ أننا نريدُ أن نعرف: كيف أخشعُ في صلاتي؟",
+   "en": "Let's start with search. Say we want to know how to have more focus in our prayer.",
+   "reuse_ar": "tut-c02:search_1"
+  },
+  {
+   "chapter": "c02",
+   "id": "search_2",
+   "ar": "نضغطُ مربعَ البحث، ونكتبُ السؤالَ كما نسألُه عادةً.",
+   "en": "We click the search box. The lessons are in Arabic, so we type the question in Arabic.",
+   "reuse_ar": "tut-c02:search_2"
+  },
+  {
+   "chapter": "c02",
+   "id": "search_3",
+   "ar": "ها هي النتائج. كلُّ نتيجةٍ هنا مقطعٌ من درس، تكلّمَ فيه أحدُ العلماءِ عن سؤالِنا.",
+   "en": "Here are the results. Each one is a passage from a lesson where a scholar talks about our question.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c02",
+   "id": "search_4",
+   "ar": "نقرأُ كلامَه مكتوبًا، وفي أولِه وقتُه في الدرس، وتحتَه عنوانُ الدرسِ واسمُ الشيخ.",
+   "en": "We can read what he said, with its time in the lesson at the start, and the lesson's title and the sheikh's name below.",
+   "reuse_ar": "tut-c02:search_4"
+  },
+  {
+   "chapter": "c02",
+   "id": "search_5",
+   "ar": "هذه النتيجةُ من كلامِ الشيخِ منصور الغامدي، وهي جوابٌ مباشرٌ عن سؤالِنا. سنفتحُها بعد قليل.",
+   "en": "This one is from Sheikh Mansour Al-Ghamdi, and it answers our question directly. We'll open it in a moment.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c02",
+   "id": "search_6",
+   "ar": "لكنْ قبلَ ذلك، نتعرّفُ على بقيةِ صفحةِ البحث. في أعلاها تبويبات: «التفريغات» هي ما نراه الآن، أي الكلامُ داخلَ الدروس.",
+   "en": "But first, let's look at the rest of the search page. At the top there are tabs. Transcripts is what we're seeing now: what was said inside the lessons.",
+   "reuse_ar": "tut-c02:search_6"
+  },
+  {
+   "chapter": "c02",
+   "id": "search_7",
+   "ar": "أمّا «المواد» ففيها الدروسُ التي في عناوينِها أو أوصافِها كلماتُ سؤالِنا.",
+   "en": "Media lists lessons whose titles or descriptions have the words of our question.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c02",
+   "id": "search_8",
+   "ar": "وبجانبِها قوائمُ التشغيل، والمتحدِّثون، والقنوات، نبحثُ فيها بالطريقةِ نفسِها. ثم نعودُ إلى «التفريغات».",
+   "en": "Next to it are Playlists, Speakers and Channels, searched the same way. Then we go back to Transcripts.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c02",
+   "id": "search_9",
+   "ar": "إذا كثُرتِ النتائج، نُضيِّقُها من زرِّ التصفية. نختارُ «المتحدث»، ونكتبُ اسمَ الشيخ، ثم نختارُه.",
+   "en": "When there are lots of results, narrow them down with the filter button. We open Speaker, type the sheikh's name, and pick him.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c02",
+   "id": "search_10",
+   "ar": "فلا تبقى إلا نتائجُه. وبالطريقةِ نفسِها نُصفّي النتائجَ بالقناة، أو بقائمةِ التشغيل، أو بمدةِ الدرس، أو بتاريخِ نشرِه.",
+   "en": "Now only his results are left. In the same way, you can filter by channel, by playlist, by the lesson's duration, or by its publication date.",
+   "reuse_ar": "tut-c02:search_10"
+  },
+  {
+   "chapter": "c02",
+   "id": "search_11",
+   "ar": "نُغلقُ التصفية. ومن زرِّ الترتيب نختارُ ترتيبَ النتائج: الأكثرُ صلةً بالسؤال، أو الأحدث، أو الأقدم، أو حسبَ المدة.",
+   "en": "Let's close the filters. The sort button sets the order: by relevance, newest, oldest, or by length.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c02",
+   "id": "search_12",
+   "ar": "وأخيرًا، «تحميل النتائج» يُنزِّلُ ما يصلُ إلى مئةِ نتيجةٍ في ملفِّ إكسِل.",
+   "en": "And Download results saves up to a hundred results in an Excel file.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c03",
+   "id": "lesson_1",
+   "ar": "لنفتحِ الآن نتيجةَ الشيخ.",
+   "en": "Now let's open the sheikh's result.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c03",
+   "id": "lesson_2",
+   "ar": "فُتحَ الدرسُ على الدقيقةِ نفسِها. هنا الفيديو، وبجانبِه تفريغُ الدرس: كلامُ الشيخِ مكتوبًا، سطرًا سطرًا.",
+   "en": "The lesson opens at that same minute. Here's the video, and next to it is the transcript: everything the sheikh says, written out line by line.",
+   "reuse_ar": "tut-c03:lesson_2"
+  },
+  {
+   "chapter": "c03",
+   "id": "lesson_3",
+   "ar": "السطرُ المظلَّلُ هو الذي وصلنا إليه.",
+   "en": "The highlighted line is where we are.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c03",
+   "id": "lesson_4",
+   "ar": "لاحِظْ أنّ التفريغَ يتبعُ كلامَ الشيخ، والسطرُ المظلَّلُ ينتقلُ معه.",
+   "en": "Notice how the transcript follows him, and the highlight moves along as he speaks.",
+   "reuse_ar": "tut-c03:lesson_4"
+  },
+  {
+   "chapter": "c03",
+   "id": "lesson_5",
+   "ar": "إذا أردتَ أن تسمعَ سطرًا بعينِه، فاضغطْ وقتَه، فيبدأُ الفيديو منه.",
+   "en": "To hear a particular line, click its time, and the video jumps to it.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c03",
+   "id": "lesson_6",
+   "ar": "أمّا إذا أردتَ أن تشاهدَ الفيديو وحدَه، بحجمٍ أكبر، فاضغطْ «العودة إلى المشاهدة».",
+   "en": "If you'd rather just watch, with a bigger video, click Back to watching.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c03",
+   "id": "lesson_7",
+   "ar": "تحتَ الفيديو قسمُ «شاهد أيضًا»، فيه دروسٌ أخرى قد تهمُّك.",
+   "en": "Under the video, Also watch has more lessons you may like.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c03",
+   "id": "lesson_8",
+   "ar": "هذا الدرسُ حلقةٌ من سلسلةٍ اسمُها: برنامج وتزوَّدوا. بجانبِ الفيديو حلقاتُها كلُّها، والحلقةُ التي نحن فيها مظلَّلة.",
+   "en": "This lesson is one episode of a series. Its episodes are listed next to the video, with the one we're on highlighted.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c03",
+   "id": "lesson_9",
+   "ar": "ولكي نَنْتَقِلَ إلى الحلقةِ التالية، نضغطُ «التالي».",
+   "en": "To go on to the next episode, click Next.",
+   "reuse_ar": "tut-c07:series_2"
+  },
+  {
+   "chapter": "c03",
+   "id": "lesson_10",
+   "ar": "هذه هي الحلقةُ الثالثة. ومن القائمةِ نفسِها نفتحُ أيَّ حلقةٍ نريدُها، فنرجعُ إلى الحلقةِ الثانية.",
+   "en": "This is episode three. From the same list you can open any episode directly, so we go back to ours.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c03",
+   "id": "lesson_11",
+   "ar": "للاستماعِ إلى الصوتِ وحدَه، نوقفُ الفيديو أولًا، فيظهرُ في أعلاه زرُّ «صوتيات». نضغطُه.",
+   "en": "To listen to the audio alone, pause the video first, and an Audio button shows up at its top. Click it.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c03",
+   "id": "lesson_12",
+   "ar": "ثم نرجعُ إلى التفريغِ بزرِّ «ابدأ الدراسة».",
+   "en": "Then we get the transcript back with Start studying.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c04",
+   "id": "tools_1",
+   "ar": "نبدأُ بأدواتِ الدرس. أوّلُها تنزيلُ التفريغِ كاملًا، من زرِّ التحميلِ هنا، بجانبِ مربعِ البحث.",
+   "en": "Now the lesson's tools. The first one downloads the whole transcript, with the download button here, next to the search box.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c04",
+   "id": "tools_2",
+   "ar": "نختارُ الصيغةَ التي تناسبُنا: ملفَّ بي دي إف، أو نصًّا مع توقيتات، أو نصًّا عاديًّا. نختارُ النصَّ مع التوقيتاتِ مثلًا، ونضغطُ «تحميل التفريغ».",
+   "en": "Pick the format you need: a PDF document, SRT subtitles with timestamps, or plain text. Let's pick SRT, and click Download transcript.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c04",
+   "id": "tools_3",
+   "ar": "في أعلى التفريغِ مربعُ بحث، يبحثُ في هذا الدرسِ وحدَه. نكتبُ فيه كلمةَ: الصِّلة.",
+   "en": "Above the transcript there's a search box that searches just this lesson. Let's type in the Arabic word for connection.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c04",
+   "id": "tools_4",
+   "ar": "فتظهرُ الأسطرُ التي فيها هذه الكلمة. نضغطُ وقتَ هذا السطر، ونسمع.",
+   "en": "It shows the lines with that word. Let's click this line's time and listen.",
+   "reuse_ar": "tut-c03:lesson_7"
+  },
+  {
+   "chapter": "c04",
+   "id": "tools_5",
+   "ar": "نوقفُ الصوتَ هنا، ثم نضغطُ السطرَ نفسَه، فتظهرُ قائمتُه. منها «نسخ»: ينسخُ نصَّ السطرِ لتلصقَه حيثُ شئت.",
+   "en": "Let's pause here, and click the line itself to bring up its menu. Copy copies the line's text, to paste wherever you like.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c04",
+   "id": "tools_6",
+   "ar": "نضغطُ السطرَ مرةً أخرى، ونختارُ «قص»، فتُفتحُ أداةُ «قص الصوت»، وفيها بدايةُ السطرِ ونهايتُه.",
+   "en": "Click the line again and choose Clip: the Trim audio tool opens with the line's start and end.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c04",
+   "id": "tools_7",
+   "ar": "يمكنُك أيضًا أن تكتبَ الوقتَ بنفسِك، كما نُعدِّلُ هنا وقتَ النهاية.",
+   "en": "You can also type a time in yourself, like we do here for the end.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c04",
+   "id": "tools_8",
+   "ar": "ثم نسمعُ المقطعَ من «معاينة الاختيار».",
+   "en": "Then we listen to it with Preview selection.",
+   "reuse_ar": "tut-c06:tools_6"
+  },
+  {
+   "chapter": "c04",
+   "id": "tools_9",
+   "ar": "ونُنزِّلُه من «تنزيل الاختيار».",
+   "en": "And we download it with Download selection.",
+   "reuse_ar": "tut-c06:tools_6b"
+  },
+  {
+   "chapter": "c04",
+   "id": "tools_10",
+   "ar": "لمشاركةِ الدرسِ من موضعٍ معيّن، أوقفِ الصوتَ عندَه أولًا. وهو الآن متوقّفٌ عندَ بدايةِ المقطع.",
+   "en": "To share the lesson from a particular moment, pause it there first. It's paused now at the start of the clip.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c04",
+   "id": "tools_11",
+   "ar": "نضغطُ زرَّ المشاركة، ونختارُ «البدء من الوقت الحالي»، ثم ننسخُ الرابط.",
+   "en": "Click the share button, choose Start at the current time, and copy the link.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c05",
+   "id": "acct_1",
+   "ar": "نعودُ إلى التفريغ. في هذا السطرِ فائدةٌ نريدُ أن نكتبَها: نضغطُه، ونختارُ «ملاحظة».",
+   "en": "Back to the transcript. There's something in this line we'd like to write down: click it, and choose Note.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c05",
+   "id": "acct_2",
+   "ar": "يطلبُ الموقعُ تسجيلَ الدخول، لأنّ الملاحظاتِ تُحفَظُ في حسابِك، والحسابُ مجاني. نضغطُ «سجّل الآن».",
+   "en": "The site asks us to sign in, because notes are kept in your account, and the account is free. We click Sign up.",
+   "reuse_ar": "tut-c04:acct_2"
+  },
+  {
+   "chapter": "c05",
+   "id": "acct_3",
+   "ar": "يمكنُ التسجيلُ بحسابِ جوجل أو آبل، لكنّنا سنختارُ «المتابعة بالبريد الإلكتروني».",
+   "en": "You can sign up with Google or Apple, but we'll choose Continue with email.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c05",
+   "id": "acct_4",
+   "ar": "نكتبُ الاسم، ثم البريدَ الإلكتروني، ثم كلمةَ المرور، ونكتبُها مرةً ثانيةً للتأكيد.",
+   "en": "We type a name, an email address and a password, then the password again to confirm it.",
+   "reuse_ar": "tut-c04:acct_4"
+  },
+  {
+   "chapter": "c05",
+   "id": "acct_5",
+   "ar": "ثم نضغطُ «التسجيل».",
+   "en": "Then click Sign up.",
+   "reuse_ar": "tut-c04:acct_5"
+  },
+  {
+   "chapter": "c05",
+   "id": "acct_6",
+   "ar": "يُخبرُنا الموقعُ أنه أرسلَ إلى بريدِنا الإلكتروني رسالةً، فيها رابطُ تأكيدِ الحساب.",
+   "en": "The site tells us it has sent our email a message, with a link to confirm the account.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c05",
+   "id": "acct_7",
+   "ar": "نفتحُ بريدَنا في تبويبٍ جديد، ونكتبُ عنوانَ موقعِه في شريطِ العنوان.",
+   "en": "We open our email in a new tab, and type its address in the address bar.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c05",
+   "id": "acct_7b",
+   "ar": "فنجدُ رسالةً من فقيه. نفتحُها، ونضغطُ «تأكيد بريدِيَ الإلكتروني».",
+   "en": "There's a message from فقيه. We open it, and click Confirm my email address.",
+   "reuse_ar": "tut-c04:acct_7@فنجد"
+  },
+  {
+   "chapter": "c05",
+   "id": "acct_8",
+   "ar": "تأكّدَ بريدُنا، وفُتحت صفحةُ الدخول. نضغطُ «المتابعة بالبريد الإلكتروني»، ونكتبُ البريدَ وكلمةَ المرور،",
+   "en": "Our email is confirmed, and the sign-in page has opened. Click Continue with email, and type the email and password,",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c05",
+   "id": "acct_8b",
+   "ar": "ثم نضغطُ «تسجيل الدخول».",
+   "en": "then click Sign in.",
+   "reuse_ar": "tut-c04:acct_8b"
+  },
+  {
+   "chapter": "c05",
+   "id": "acct_9",
+   "ar": "دخلنا إلى حسابِنا، وأعادَنا الموقعُ إلى السطرِ نفسِه. نختارُ «ملاحظة» من جديد.",
+   "en": "We're signed in, and the site has brought us back to the same line. We choose Note again.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c05",
+   "id": "acct_9m",
+   "ar": "نعودُ إلى «صوتيات» كما كنّا.",
+   "en": "We go back to Audio, as before.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c06",
+   "id": "study_2",
+   "ar": "نكتبُ ما استفدناه من هذا السطر،",
+   "en": "We write down what we took from this line,",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c06",
+   "id": "study_3",
+   "ar": "ثم نضغطُ «حفظ».",
+   "en": "and click Save.",
+   "reuse_ar": "tut-c05:study_3"
+  },
+  {
+   "chapter": "c06",
+   "id": "study_4",
+   "ar": "صارتِ الملاحظةُ محفوظةً في حسابِنا. ولحفظِ السطرِ نفسِه، لترجعَ إليه لاحقًا، نفتحُ قائمتَه ونختارُ «حفظ».",
+   "en": "The note is saved to our account. To save the line itself, so you can come back to it later, open its menu and choose Save.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c06",
+   "id": "study_5",
+   "ar": "في أعلى اللوحةِ تبويبات: في «الملاحظات» نجدُ ملاحظتَنا، وفي «الإشارات المرجعية» السطرَ الذي حفظناه.",
+   "en": "At the top of the panel there are tabs. Notes has the note we wrote, and Bookmarks has the line we saved.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c06",
+   "id": "study_5b",
+   "ar": "أمّا «الكُنَّاشة» فمكانٌ تكتبُ فيه ملخّصَ الدرسِ كلِّه.",
+   "en": "And the Notebook is where you write a summary of the whole lesson.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c06",
+   "id": "study_6",
+   "ar": "نكتبُ عنوانًا، ثم نجعلُ ما بعدَه قائمةَ نقاط، ونكتبُ ما تعلّمناه.",
+   "en": "We type a title, turn what follows into a bulleted list, and write down what we learned.",
+   "reuse_ar": "tut-c05:study_6"
+  },
+  {
+   "chapter": "c06",
+   "id": "study_7",
+   "ar": "لا حاجةَ هنا إلى زرِّ حفظ: الكُنَّاشةُ تُحفَظُ وحدَها ونحن نكتب.",
+   "en": "There's no save button: the notebook saves itself as we type.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c06",
+   "id": "study_8",
+   "ar": "بعدَ تسجيلِ الدخول، ظهرَ زرٌّ جديدٌ أسفلَ اللوحة.",
+   "en": "Now that we're signed in, there's a new button at the bottom of the panel.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c06",
+   "id": "study_9",
+   "ar": "اضغطْ عليه إذا أتممتَ الدرس، ليعرفَ الموقعُ أنك شاهدتَه. وإنْ ضغطتَه خطأً، فاضغطْه مرةً أخرى.",
+   "en": "Click it to mark the lesson as watched. If you clicked it by mistake, click it again to undo it.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c06",
+   "id": "menu_1",
+   "ar": "لاحِظْ أيضًا أنّ في الشريطِ الجانبيِّ أقسامًا جديدة. نفتحُ القائمةَ لنرى أسماءَها: «مساحتي»، وتحتَها الكُنَّاشات، والملاحظات، والإشاراتُ المرجعية، والسجلّ.",
+   "en": "Notice too that the sidebar has new sections. Let's open the menu to see their names: My space, and under it Notebooks, Notes, Bookmarks and History.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c06",
+   "id": "menu_2",
+   "ar": "يمكنُ أن نطويَها بهذا السهمِ بجانبِ «مساحتي»، فيقصُرُ الشريط، وتظهرُ الأقسامُ التي بعدَها: المتحدثون، والقنوات، وقوائمُ التشغيل، والمقاطعُ القصيرة.",
+   "en": "We can fold them away with this arrow next to My space. The bar gets shorter, and the sections after it come into view: Speakers, Channels, Playlists and Shorts.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c06",
+   "id": "menu_3",
+   "ar": "نُغلقُ القائمة.",
+   "en": "Let's close the menu.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c07",
+   "id": "people_1",
+   "ar": "أعجبَنا كلامُ الشيخ، ونريدُ دروسَه الأخرى. نفتحُ «المتحدثون» من الشريطِ الجانبي، ونكتبُ اسمَه في البحث.",
+   "en": "We liked what the sheikh said, and we want more of his lessons. Open Speakers from the sidebar, and type his name in the search.",
+   "reuse_ar": "tut-c08:people_1"
+  },
+  {
+   "chapter": "c07",
+   "id": "people_2",
+   "ar": "ونفتحُ صفحتَه. فيها تبويبات: مَوادُّهُ، ومقاطعُه القصيرة، وقوائمُ تشغيلِه.",
+   "en": "Then open his page. It has tabs for his media, his Shorts and his playlists.",
+   "reuse_ar": "tut-c08:people_2"
+  },
+  {
+   "chapter": "c07",
+   "id": "people_3",
+   "ar": "نفتحُ البحثَ من أعلى الصفحة. لاحِظْ أنّ الموقعَ وضعَ اسمَ الشيخِ تحتَ عبارةِ «البحث ضمن». نبحثُ عن الخشوعِ في دروسِه.",
+   "en": "Open the search at the top of the page. Notice the site has put the sheikh's name under Searching within. Let's search his lessons for focus in prayer.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c07",
+   "id": "people_4",
+   "ar": "فلا تظهرُ إلا نتائجُ الشيخ. نُغلقُ البحث، ونضغطُ «تفضيل»، فيصيرُ الشيخُ في أولِ قائمةِ المتحدثين.",
+   "en": "Only his results show up. Let's close the search and click Favorite, and he moves to the top of the speakers list.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c07",
+   "id": "people_5",
+   "ar": "القنواتُ مثلُ المتحدثين: نبحثُ عن القناة، ونفتحُ صفحتَها، ونضيفُها إلى المفضلة.",
+   "en": "Channels work like speakers: search for the channel, open its page, and add it to your favorites.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c07",
+   "id": "people_5b",
+   "ar": "والبحثُ من أعلى صفحتِها يقتصرُ عليها كذلك. نكتبُ مثلًا: الصلاة.",
+   "en": "The search at the top of its page is limited to it too. Let's type: prayer.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c07",
+   "id": "people_6",
+   "ar": "في «قوائم التشغيل» نجدُ السلسلةَ بعنوانِها، ونفتحُها.",
+   "en": "In Playlists, you find a series by its title, and open it.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c07",
+   "id": "people_6b",
+   "ar": "ومن أعلى صفحتِها نبحثُ في حلقاتِها وحدَها. نكتبُ مثلًا: الصِّلة.",
+   "en": "From the top of its page you search its episodes only. Let's type: connection.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c08",
+   "id": "shorts_1",
+   "ar": "نعودُ إلى الصفحةِ الرئيسيةِ لنشاهدَ بعضَ المقاطعِ القصيرةِ من دروسِ العلماء. نفتحُ واحدًا منها.",
+   "en": "Back on the home page, let's watch some Shorts from scholars' lessons. Let's open one.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c08",
+   "id": "shorts_2",
+   "ar": "ننتقلُ إلى المقطعِ التالي بهذا السهم، أو بسهمِ لوحةِ المفاتيح.",
+   "en": "Move to the next one with this arrow, or with the arrow key on your keyboard.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c08",
+   "id": "shorts_3",
+   "ar": "وإذا ضَغَطْتَ عنوانَ المقطعِ، فَتَحْتَ صفحتَه.",
+   "en": "Click a short's title to open its own page.",
+   "reuse_ar": "tut-c09:shorts_3"
+  },
+  {
+   "chapter": "c09",
+   "id": "day2_1",
+   "ar": "في اليومِ التالي، نرجعُ إلى فقيه لنُكمِلَ الدرس. نفتحُ «مساحتي» من الشريطِ الجانبي.",
+   "en": "The next day, we come back to فقيه to carry on with the lesson. Open My space from the sidebar.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c09",
+   "id": "day2_1a",
+   "ar": "نكتبُ عنوانَ الموقعِ في المتصفح. حسابُنا ما زالَ مفتوحًا، فلا حاجةَ إلى تسجيلِ الدخولِ من جديد.",
+   "en": "We type the site's address in the browser. We're still signed in, so there's no need to sign in again.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c09",
+   "id": "day2_2",
+   "ar": "في أعلاها آخرُ درسٍ كنّا فيه. نضغطُ «متابعة الاستماع»، فيُكمِلُ الدرسُ من حيثُ توقّفنا.",
+   "en": "At the top is the last lesson we were on. Click Resume media, and it carries on from where we stopped.",
+   "reuse_ar": "tut-c10:day2_2"
+  },
+  {
+   "chapter": "c09",
+   "id": "day2_3",
+   "ar": "ونرجعُ إلى «مساحتي». هنا كلُّ ما حفظناه: الملاحظات، والإشاراتُ المرجعية، والكُنَّاشات.",
+   "en": "Back in My space, here's everything we saved: our notes, our bookmarks, and our notebooks.",
+   "reuse_ar": "tut-c10:day2_3"
+  },
+  {
+   "chapter": "c09",
+   "id": "day2_4",
+   "ar": "في «السجل» كلُّ درسٍ فتحناه، مرتّبًا بالأيام: اليوم، وأمس. ومع كلِّ درسٍ الدقيقةُ التي توقّفنا عندها.",
+   "en": "History has every lesson we opened, by day: today, and yesterday, each with the minute where we stopped.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c09",
+   "id": "day2_5",
+   "ar": "يمكنُ أن نحذفَ أيَّ درسٍ من السجلِّ بزرِّ الحذفِ هذا.",
+   "en": "You can delete any lesson from your history with this delete button.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c11",
+   "id": "more_1",
+   "ar": "في أسفلِ كلِّ صفحةٍ روابطُ مهمة: تطبيقُ فقيه على آيفون وأندرويد، وفي متجرِ آب غاليري من هواوي، تدخلُ إليه بالحسابِ نفسِه.",
+   "en": "At the bottom of every page there are some useful links: the فقيه app for iPhone and Android, and on Huawei's AppGallery, where you sign in with the same account.",
+   "reuse_ar": null
+  },
+  {
+   "chapter": "c11",
+   "id": "more_2",
+   "ar": "وصفحةُ ربطِ فقيه بالمساعِداتِ الذكية، مثلِ ChatGPT وClaude وGemini، وقد شرحناها في فيديو خاص.",
+   "en": "A page on connecting فقيه to AI assistants like ChatGPT, Claude and Gemini, which we covered in a separate video.",
+   "reuse_ar": "tut-c12:more_2"
+  },
+  {
+   "chapter": "c11",
+   "id": "more_3",
+   "ar": "وصفحةُ «تَواصَلْ معنا»، لأيِّ سؤالٍ أو اقتراح.",
+   "en": "And Contact us, for any question or suggestion.",
+   "reuse_ar": "tut-c12:more_3"
+  },
+  {
+   "chapter": "c11",
+   "id": "close_1",
+   "ar": "إذن، تعلّمنا في هذا الفيديو كيف نبحثُ في فقيه، ونفتحُ الدرسَ على دقيقةِ الجواب، ونكتبُ ما نستفيدُه ونحفظُه، ثم نجدُه في «مساحتي».",
+   "en": "So, in this video we learned how to search فقيه, open a lesson at the minute of the answer, write down and save what we learn, and find it all again in My space.",
+   "reuse_ar": "tut-c12:close_1"
+  },
+  {
+   "chapter": "c11",
+   "id": "close_2",
+   "ar": "نسألُ اللهَ أن ينفعَ به. والسلامُ عليكم ورحمةُ الله.",
+   "en": "We hope you find it useful. Assalamu alaikum.",
+   "reuse_ar": "tut-c12:close_2"
+  }
+ ]
+}

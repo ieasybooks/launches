@@ -4,6 +4,8 @@ import base64, json, os, pathlib, urllib.request, urllib.error
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 def api_key():
+    if value := os.getenv("ELEVENLABS_API_KEY", "").strip():
+        return value
     # the film's own .env, or the one shared by every film at the repository root
     for env in (ROOT / ".env", ROOT.parent / ".env"):
         if not env.exists():

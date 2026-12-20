@@ -1,8 +1,10 @@
 import React from "react";
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { Film } from "./film/Film";
 import { FPS } from "./lib/motion";
 import { buildTimeline, type Lang } from "./lib/timeline";
+import { Story, STORIES, STORY_SHAPES, storyEdit } from "./stories/Story";
+import { Thumbnail } from "./stories/Thumbnail";
 import { Measure } from "./Measure";
 
 const SHAPES = [
@@ -27,6 +29,34 @@ export const RemotionRoot: React.FC = () => (
         />
       )),
     )}
-    <Composition id="Measure" component={Measure} width={64} height={64} fps={FPS} durationInFrames={1} defaultProps={{ lang: "ar" as Lang }} />
+    {STORIES.flatMap((film) =>
+      LANGS.flatMap((lang) =>
+        STORY_SHAPES.map(([shape, width, height]) => {
+          const id = `Mofied-${film}-${lang}-${shape}`;
+          const props = { width, height, defaultProps: { lang, film } };
+          return (
+            <React.Fragment key={id}>
+              <Composition
+                {...props}
+                id={id}
+                component={Story}
+                fps={FPS}
+                durationInFrames={Math.round(storyEdit[film].length * FPS)}
+              />
+              <Still {...props} id={`Thumb-${id}`} component={Thumbnail} />
+            </React.Fragment>
+          );
+        }),
+      ),
+    )}
+    <Composition
+      id="Measure"
+      component={Measure}
+      width={64}
+      height={64}
+      fps={FPS}
+      durationInFrames={1}
+      defaultProps={{ lang: "ar" as Lang }}
+    />
   </>
 );

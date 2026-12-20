@@ -38,29 +38,36 @@ export const BudgetPill: React.FC<{ lang: Lang; minutes: number; style?: React.C
   </div>
 );
 
-export const Header: React.FC<{ lang: Lang; minutes: number; sound?: boolean }> = ({ lang, minutes, sound = true }) => (
+export const Header: React.FC<{ lang: Lang; minutes: number; sound?: boolean; share?: boolean }> = ({ lang, minutes, sound = true, share = false }) => (
   <div style={{ position: "absolute", top: TOP, left: 20, right: 20, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, zIndex: 3 }}>
     <div style={{ display: "flex", gap: 12 }}>
       <Circle><Icon name="info" size={21} /></Circle>
       {sound && <Circle><Icon name="volume" size={21} /></Circle>}
+      {share && <Circle>
+        <svg width={20} height={20} viewBox="0 0 24 24" stroke="white" strokeWidth={2} fill="none" strokeLinecap="round" strokeLinejoin="round">
+          <path d="m16 6-4-4-4 4M12 2v13M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" />
+        </svg>
+      </Circle>}
     </div>
     <BudgetPill lang={lang} minutes={minutes} />
   </div>
 );
 
 /** A media page: the clip, the top and bottom fades, the header and the bottom stack. */
-export const MediaScreen: React.FC<{ m: Media; lang: Lang; minutes: number; videoFrom: number; t: number }> = ({ m, lang, minutes, videoFrom, t }) => {
+export const MediaScreen: React.FC<{ m: Media; lang: Lang; minutes: number; videoFrom: number; t: number; share?: boolean; videoHeight?: number }> = ({ m, lang, minutes, videoFrom, t, share, videoHeight = PHONE_H }) => {
   const { fps } = useVideoConfig();
   const elapsed = m.clipOffset * 1000 + Math.max(0, t - videoFrom) * 1000;
   const progress = Math.min(1, elapsed / m.durationMs);
   return (
     <div style={{ position: "absolute", inset: 0, background: C.screen, overflow: "hidden" }}>
       <Sequence from={Math.round(videoFrom * fps)} layout="none">
-        <OffthreadVideo src={staticFile(m.file)} muted style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
+        <OffthreadVideo src={staticFile(m.file)} muted style={{ position: "absolute", inset: 0, width: "100%", height: videoHeight, objectFit: "cover" }} />
       </Sequence>
       <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: SAFE_TOP + 110, background: "linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0))" }} />
       <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 256 + SAFE_BOTTOM + 16, background: "linear-gradient(rgba(0,0,0,0) 0px, rgba(0,0,0,0.62) 80px, rgba(0,0,0,0.68) 100%)" }} />
-      <Header lang={lang} minutes={minutes} />
+      {videoHeight < PHONE_H && <div style={{ position: "absolute", top: videoHeight - 154, width: "100%", height: 155,
+        background: `linear-gradient(transparent, ${C.screen})` }} />}
+      <Header lang={lang} minutes={minutes} share={share} />
       <div style={{ position: "absolute", left: 20, right: 20, bottom: SAFE_BOTTOM + 16, direction: "rtl" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 9, minHeight: 44 }}>
           <Img src={staticFile(m.portrait)} style={{ width: 30, height: 30, borderRadius: 15, border: "1px solid #ffffff26", objectFit: "cover" }} />

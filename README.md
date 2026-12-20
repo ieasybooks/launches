@@ -19,8 +19,9 @@ Launch films for ieasybooks products, built with [Remotion](https://www.remotion
 - [Islam in 200 Q&A](islam200qa/README.md): the redesign film for الإسلام في ٢٠٠ سؤال وجواب, the first Islamic
   open-source app under ieasybooks (2022): the 2022 app changes, on the same question, into the 2026 app, in Arabic
   at 60 fps in 9:16 and 4:5, with the sheikh's own voice and no music.
-- [Mofied](mofied/README.md): the launch film for مفيد, curated Islamic short media with reminders and finite
-  sessions, in Arabic and English, both aspect ratios at 60 fps, a drawn iPhone and no music.
+- [Mofied](mofied/README.md) introduces مفيد, a collection of short Islamic clips with reminders and finite
+  sessions. Two [follow-up films](mofied/README.md#follow-up-films) explore contentment and sharing a clip
+  with a parent. All three have Arabic and English editions at 60 fps with no music.
 - [Musicless](musicless/README.md): the launch film for Musicless (بلا موسيقى), the browser extension that removes
   most of the music from YouTube videos and keeps the voices, in English and Arabic at 60 fps in 16:9, 9:16 and
   4:5, with no music.
@@ -39,7 +40,8 @@ Launch films for ieasybooks products, built with [Remotion](https://www.remotion
 - [Yoom.ly](yoomly/README.md) shows how to type `mar7aba` on an English keyboard, press Space for «مرحبا» and copy
   the Arabic text. The 12-second film uses real editor captures and nine taps, with no music or narration.
 
-The launch films render in 16:9 and 9:16. Musicless, Shawared and Yoom.ly also include 4:5.
+The launch films render in 16:9 and 9:16. Musicless, Shawared, Yoom.ly and the Mofied follow-ups
+also include 4:5.
 The Musicless audio files and Islam in 200 Q&A films come in 9:16 and 4:5, the Aljam3 MCP setup film in 16:9
 and the Musicless Android setup film in 9:16. The Faqieh project lists its own formats.
 Each directory is a self-contained project with its own

@@ -1,0 +1,60 @@
+{
+  "morning": {
+    "length": 38,
+    "audio": {
+      "hook": 0.24,
+      "app": 4.88,
+      "qanaah": 7.65,
+      "return": 29.1,
+      "tag": 33.48
+    },
+    "cues": [
+      {"start": 0.24, "end": 2.34, "ar": "كنتَ راضيًا عن صباحك…", "en": "Were you happy with your morning…"},
+      {"start": 2.34, "end": 4.8, "ar": "قبل أن ترى صباح غيرك؟", "en": "until you saw someone else’s?"},
+      {"start": 4.88, "end": 7.55, "ar": "ثم فتحتَ تطبيق مفيد.", "en": "Then you opened the Mofied app."},
+      {"start": 8.45, "end": 11.03, "ar": "والنظر إلى مَن هو دونَه في الدنيا", "en": "Looking at those who have less than you"},
+      {"start": 11.03, "end": 13.54, "ar": "يفتحُ بابَ القناعة.", "en": "opens the door to contentment."},
+      {"start": 13.72, "end": 16.14, "ar": "قال عليه الصلاة والسلام", "en": "The Prophet, peace be upon him, said"},
+      {"start": 16.41, "end": 19.16, "ar": "«انظروا إلى مَن هو أسفلَ منكم،", "en": "“Look at those who have less than you,"},
+      {"start": 19.25, "end": 22.34, "ar": "ولا تنظروا إلى مَن هو فوقَكم،", "en": "and do not look at those who have more."},
+      {"start": 22.41, "end": 26.53, "ar": "فهو أَجْدَرُ ألّا تَزْدَروا نعمةَ الله عليكم».", "en": "That way, you’re less likely to overlook Allah’s blessings upon you.”", "wrapBefore": {"ar": "نعمةَ", "en": "to overlook"}},
+      {"start": 26.64, "end": 28.36, "ar": "متّفقٌ عليه.", "en": "Reported by al-Bukhari and Muslim."},
+      {"start": 29.1, "end": 30.85, "ar": "لم يتغيّر فطورك…", "en": "Same breakfast…"},
+      {"start": 30.86, "end": 33.25, "ar": "لكنّك رأيتَ النعمة فيه.", "en": "but now you see it as a blessing."},
+      {"start": 33.48, "end": 34.42, "ar": "مفيد.", "en": "Mofied."},
+      {"start": 34.42, "end": 36.55, "ar": "شاهد ما يبقى معك.", "en": "Watch what stays with you."}
+    ]
+  },
+  "father": {
+    "length": 38,
+    "audio": {
+      "iyad": 0.15,
+      "reason": 6.98,
+      "memory": 15.93,
+      "reveal": 20.85,
+      "close": 29.72,
+      "share": 33.0,
+      "name": 35.91
+    },
+    "cues": [
+      {"start": 0.15, "end": 2.66, "ar": "فلا تَستَهِنْ بأيّ قيمةٍ تربويّة", "en": "Never underestimate the values"},
+      {"start": 2.66, "end": 4.96, "ar": "تغرسُها في ولدِكَ وهو صغير.", "en": "you instill in your child at a young age."},
+      {"start": 5.04, "end": 6.88, "ar": "قد لا ترى أثرَها اليوم.", "en": "You may not see their effect today."},
+      {"start": 6.98, "end": 12.65, "ar": "سمع عبد الله هذا المقطع في تطبيق مفيد… فخطر بباله أبوه.", "en": "Abdullah heard this clip on Mofied… and thought of his dad.", "wrapBefore": {"ar": "فخطر", "en": "and thought"}},
+      {"start": 15.93, "end": 20.52, "ar": "بابا، تذكر يوم رجّعتني للدكّان عشان أردّ الفلوس الزايدة؟", "en": "Dad, remember when you sent me back to the shop to return the extra change?", "wrapBefore": {"ar": "عشان", "en": "to the shop"}},
+      {"start": 20.85, "end": 24.5, "ar": "اليوم… ابني هو اللي رجّعني.", "en": "Today… it was my son who sent me back."},
+      {"start": 29.72, "end": 32.82, "ar": "بعض الفوائد لا تقف عندك.", "en": "What stays with you can reach someone else.", "wrapBefore": {"en": "can reach"}},
+      {"start": 33.0, "end": 35.56, "ar": "شاركها مع مَن خطر ببالك.", "en": "Share it with the person who came to mind.", "wrapBefore": {"en": "who came"}},
+      {"start": 35.91, "end": 37.13, "ar": "مفيد.", "en": "Mofied."}
+    ],
+    "actions": {
+      "pause": 6.45,
+      "share": 12.96,
+      "contact": 14.55,
+      "chat": 14.95,
+      "swap": 24.99,
+      "link": 27.52,
+      "play": 27.95
+    }
+  }
+}

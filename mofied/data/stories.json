@@ -1,0 +1,34 @@
+{
+  "morning": {
+    "ar": {
+      "hook": "كُنتَ راضيًا عن صباحِك… قبل أن ترى صباحَ غيرِك؟",
+      "app": "ثُمَّ فَتَحْتَ تَطْبيقَ مُفيد.",
+      "return": "لم يَتَغَيَّرْ فَطورُك… لكنَّكَ رأيْتَ النِّعْمَةَ فيه.",
+      "tag": "مُفيد. شاهِدْ ما يبقى معك."
+    },
+    "en": {
+      "hook": "Were you happy with your morning… until you saw someone else's?",
+      "app": "Then you opened the مُفيد app.",
+      "return": "Same breakfast… but now you see it as a blessing.",
+      "tag": "مُفيد. Watch what stays with you."
+    }
+  },
+  "father": {
+    "ar": {
+      "reason": "سَمِعَ عبدُ اللهِ هذا المقطعَ في تطبيقِ مُفيد… فَخَطَرَ بِبالِهِ أبوه.",
+      "memory": "بابا، تِذْكُر يوم رَجَّعْتَني لِلدُّكّان عَشان أرُدّ الفلوس الزّايدة؟",
+      "reveal": "اليوم… ابني هو اللّي رَجَّعْني.",
+      "close": "بعضُ الفوائدِ لا تَقِفُ عندك.",
+      "share": "شارِكْها مع مَن خَطَرَ ببالِك.",
+      "name": "مُفيد."
+    },
+    "en": {
+      "reason": "Abdullah heard this clip on مُفيد… and thought of his dad.",
+      "memory": "Dad, remember when you sent me back to the shop to return the extra change?",
+      "reveal": "Today… it was my son who sent me back.",
+      "close": "What stays with you can reach someone else.",
+      "share": "Share it with the person who came to mind.",
+      "name": "مُفيد."
+    }
+  }
+}

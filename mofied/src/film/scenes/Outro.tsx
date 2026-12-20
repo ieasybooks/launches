@@ -8,7 +8,7 @@ import { Lockup } from "../parts/Brand";
 
 // The end card, centred: mark and name, the tagline, the three official store badges (unmodified,
 // App Store first, each arriving as its store is named) and the address.
-const BADGES = {
+export const BADGES = {
   ar: [
     { file: "badges/app-store-ar.svg", ratio: 119.664 / 40, label: "App Store" },
     { file: "badges/google-play-ar.png", ratio: 564 / 168, label: "Google Play" },

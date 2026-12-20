@@ -1,6 +1,6 @@
 # ieasybooks launches
 
-Launch films for ieasybooks products, built with [Remotion](https://www.remotion.dev).
+Launch films for ieasybooks products, built with [Remotion](https://www.remotion.dev) or Python and Skia.
 
 - [Aljam3 Desktop](aljam3-desktop/README.md): the Arabic launch film for the Aljam3 desktop app.
 - [Aljam3 MCP](aljam3-mcp/README.md): the Arabic launch film for the Aljam3 public MCP server.
@@ -36,17 +36,21 @@ Launch films for ieasybooks products, built with [Remotion](https://www.remotion
 - [Waraqa](waraqa/README.md): the launch film for ورقة, printed Arabic OCR: a single ḍamma in an Al-Ghayah scan,
   followed through layout detection, line recognition, the benchmarks, local conversion and the developer packages,
   in Arabic and English at 30 fps in 16:9 and 9:16, with no music.
+- [Yoom.ly](yoomly/README.md) shows how to type `mar7aba` on an English keyboard, press Space for «مرحبا» and copy
+  the Arabic text. The 12-second film uses real editor captures and nine taps, with no music or narration.
 
-The launch films render in 16:9 and 9:16 (Musicless and Shawared also in 4:5), the Musicless audio files and Islam
-in 200 Q&A films in 9:16 and 4:5, the Aljam3 MCP setup film in 16:9 and the Musicless Android setup film in 9:16;
-the Faqieh project's films list their own shapes. Each directory is a self-contained project with its own
+The launch films render in 16:9 and 9:16. Musicless, Shawared and Yoom.ly also include 4:5.
+The Musicless audio files and Islam in 200 Q&A films come in 9:16 and 4:5, the Aljam3 MCP setup film in 16:9
+and the Musicless Android setup film in 9:16. The Faqieh project lists its own formats.
+Each directory is a self-contained project with its own
 dependencies, scripts, narration, demo data and assets. The launch films' original Git histories are preserved.
 
 ## Quick start
 
-Requires Node 20+, ffmpeg and Python 3 with [uv](https://docs.astral.sh/uv/).
+For Yoom.ly, follow the [Python render instructions](yoomly/README.md#render). The other films use
+Remotion and require Node 20+, ffmpeg and Python 3 with [uv](https://docs.astral.sh/uv/).
 
-From the repository root, choose a film:
+Choose a Remotion project from the repository root.
 
 ```sh
 cd aljam3-desktop # or aljam3-mcp, aljam3-mcp-setup, arabi-tools, arabi-tools-ocr, arabi-tools-tashkeel, faqieh, islam200qa, mofied, musicless, musicless-audio, musicless-firefox-android, shawared, waraqa

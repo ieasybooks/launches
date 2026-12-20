@@ -1,0 +1,18 @@
+Yoom.ly
+Copyright 2026 iEasyBooks / Yoom.ly Contributors
+
+Yoom.ly adapts the Latin-to-Arabic runtime, spelling preferences, editor and
+tests of AliOsm/yoom.ly (yamli-replacement), revision
+259eb135cd0aca6f364b0a5a4fcd64c2429a8537. See LICENSE-MIT for the inherited
+copyright and permission notice. The Apache License covers this project's
+own contributions.
+
+The bundled model uses external frequency information and historical
+suggestions from Yamli. Their redistribution terms have not been confirmed.
+The project license cannot grant additional rights to third-party resources.
+See MODEL_CARD.md for origins and limitations.
+
+The editor includes Noto Naskh Arabic, IBM Plex Sans Arabic and Inter
+distributed via Fontsource under the SIL Open Font License 1.1. It also
+includes icons from Heroicons under the MIT License. See LICENSE-FONTS
+for the original notices and license texts.

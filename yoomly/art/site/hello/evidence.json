@@ -1,0 +1,310 @@
+{
+  "copied": "مرحبا ",
+  "events": {
+    "init": "",
+    "0-1": "m",
+    "0-2": "ma",
+    "0-3": "mar",
+    "0-4": "mar7",
+    "0-5": "mar7a",
+    "0-6": "mar7ab",
+    "0-7": "mar7aba",
+    "option0": "mar7aba",
+    "result0": "مرحبا ",
+    "copied": "مرحبا ",
+    "tall": "مرحبا "
+  },
+  "words": [
+    [
+      "mar7aba",
+      "مرحبا"
+    ]
+  ],
+  "layout": {
+    "init": {
+      "#editor": {
+        "x": 18,
+        "y": 95,
+        "width": 324,
+        "height": 243.8125
+      },
+      "#suggestion-popup": null,
+      "#copy": {
+        "x": 18,
+        "y": 48,
+        "width": 85.0625,
+        "height": 38
+      },
+      "#toast": {
+        "x": 162.40625,
+        "y": 338.65625,
+        "width": 35.1875,
+        "height": 15.34375
+      },
+      "footer": null
+    },
+    "0-1": {
+      "#editor": {
+        "x": 18,
+        "y": 95,
+        "width": 324,
+        "height": 243.8125
+      },
+      "#suggestion-popup": null,
+      "#copy": {
+        "x": 18,
+        "y": 48,
+        "width": 85.0625,
+        "height": 38
+      },
+      "#toast": {
+        "x": 162.40625,
+        "y": 338.65625,
+        "width": 35.1875,
+        "height": 15.34375
+      },
+      "footer": null
+    },
+    "0-2": {
+      "#editor": {
+        "x": 18,
+        "y": 95,
+        "width": 324,
+        "height": 243.8125
+      },
+      "#suggestion-popup": null,
+      "#copy": {
+        "x": 18,
+        "y": 48,
+        "width": 85.0625,
+        "height": 38
+      },
+      "#toast": {
+        "x": 162.40625,
+        "y": 338.65625,
+        "width": 35.1875,
+        "height": 15.34375
+      },
+      "footer": null
+    },
+    "0-3": {
+      "#editor": {
+        "x": 18,
+        "y": 95,
+        "width": 324,
+        "height": 243.8125
+      },
+      "#suggestion-popup": null,
+      "#copy": {
+        "x": 18,
+        "y": 48,
+        "width": 85.0625,
+        "height": 38
+      },
+      "#toast": {
+        "x": 162.40625,
+        "y": 338.65625,
+        "width": 35.1875,
+        "height": 15.34375
+      },
+      "footer": null
+    },
+    "0-4": {
+      "#editor": {
+        "x": 18,
+        "y": 95,
+        "width": 324,
+        "height": 243.8125
+      },
+      "#suggestion-popup": null,
+      "#copy": {
+        "x": 18,
+        "y": 48,
+        "width": 85.0625,
+        "height": 38
+      },
+      "#toast": {
+        "x": 162.40625,
+        "y": 338.65625,
+        "width": 35.1875,
+        "height": 15.34375
+      },
+      "footer": null
+    },
+    "0-5": {
+      "#editor": {
+        "x": 18,
+        "y": 95,
+        "width": 324,
+        "height": 243.8125
+      },
+      "#suggestion-popup": null,
+      "#copy": {
+        "x": 18,
+        "y": 48,
+        "width": 85.0625,
+        "height": 38
+      },
+      "#toast": {
+        "x": 162.40625,
+        "y": 338.65625,
+        "width": 35.1875,
+        "height": 15.34375
+      },
+      "footer": null
+    },
+    "0-6": {
+      "#editor": {
+        "x": 18,
+        "y": 95,
+        "width": 324,
+        "height": 243.8125
+      },
+      "#suggestion-popup": null,
+      "#copy": {
+        "x": 18,
+        "y": 48,
+        "width": 85.0625,
+        "height": 38
+      },
+      "#toast": {
+        "x": 162.40625,
+        "y": 338.65625,
+        "width": 35.1875,
+        "height": 15.34375
+      },
+      "footer": null
+    },
+    "0-7": {
+      "#editor": {
+        "x": 18,
+        "y": 95,
+        "width": 324,
+        "height": 243.8125
+      },
+      "#suggestion-popup": null,
+      "#copy": {
+        "x": 18,
+        "y": 48,
+        "width": 85.0625,
+        "height": 38
+      },
+      "#toast": {
+        "x": 162.40625,
+        "y": 338.65625,
+        "width": 35.1875,
+        "height": 15.34375
+      },
+      "footer": null
+    },
+    "option0": {
+      "#editor": {
+        "x": 18,
+        "y": 95,
+        "width": 324,
+        "height": 243.8125
+      },
+      "#suggestion-popup": {
+        "x": 94,
+        "y": 155,
+        "width": 240,
+        "height": 207
+      },
+      ".suggestion-option": {
+        "x": 100,
+        "y": 161,
+        "width": 228,
+        "height": 44
+      },
+      "#copy": {
+        "x": 18,
+        "y": 48,
+        "width": 85.0625,
+        "height": 38
+      },
+      "#toast": {
+        "x": 162.40625,
+        "y": 338.65625,
+        "width": 35.1875,
+        "height": 15.34375
+      },
+      "footer": null
+    },
+    "result0": {
+      "#editor": {
+        "x": 18,
+        "y": 95,
+        "width": 324,
+        "height": 243.8125
+      },
+      "#suggestion-popup": null,
+      "#copy": {
+        "x": 18,
+        "y": 48,
+        "width": 85.0625,
+        "height": 38
+      },
+      "#toast": {
+        "x": 162.40625,
+        "y": 338.65625,
+        "width": 35.1875,
+        "height": 15.34375
+      },
+      "footer": null
+    },
+    "copied": {
+      "#editor": {
+        "x": 18,
+        "y": 95,
+        "width": 324,
+        "height": 183.8125
+      },
+      "#suggestion-popup": null,
+      "#copy": {
+        "x": 18,
+        "y": 48,
+        "width": 85.0625,
+        "height": 38
+      },
+      "#toast": {
+        "x": 148.90625,
+        "y": 312.265625,
+        "width": 62.1875,
+        "height": 41.734375
+      },
+      "footer": {
+        "x": 0,
+        "y": 310,
+        "width": 360,
+        "height": 60
+      }
+    },
+    "tall": {
+      "#editor": {
+        "x": 18,
+        "y": 143.78125,
+        "width": 324,
+        "height": 323.8125
+      },
+      "#suggestion-popup": null,
+      "#copy": {
+        "x": 18,
+        "y": 76.78125,
+        "width": 85.0625,
+        "height": 38
+      },
+      "#toast": {
+        "x": 148.90625,
+        "y": 506.265625,
+        "width": 62.1875,
+        "height": 41.734375
+      },
+      "footer": {
+        "x": 0,
+        "y": 504,
+        "width": 360,
+        "height": 60
+      }
+    }
+  }
+}

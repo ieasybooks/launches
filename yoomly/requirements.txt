@@ -1,0 +1,11 @@
+brotli==1.2.1
+fonttools==4.69.1
+numpy==2.5.5
+pillow==13.0.0
+playwright==1.66.0
+pyloudnorm==0.2.0
+scipy==1.18.1
+skia-python==144.1
+soundfile==0.14.0
+soxr==1.2.0
+waitress==3.0.2

@@ -1,18 +1,24 @@
 import React from "react";
 import { AbsoluteFill, Img, staticFile, useVideoConfig } from "remotion";
+import { LaunchArt } from "../film/LaunchArt";
 import { Lockup, Mark } from "../film/parts/Brand";
 import { Icon } from "../film/parts/icons";
 import { Phone } from "../film/parts/app";
 import { PHONE_H } from "../film/context";
 import { DISPLAY, LATIN, UI, loadFonts } from "../lib/fonts";
 import { dir, honey, ivory, type SceneProps } from "./common";
-import type { Story } from "./Story";
 
-type CoverProps = React.ComponentProps<typeof Story>;
 const titles = {
+  launch: { ar: ["دقيقة…", "أم ساعة؟"], en: ["A minute…", "or an hour?"] },
   morning: { ar: ["ماذا بقي", "معك؟"], en: ["What stays", "with you?"] },
   father: { ar: ["مَن خطر", "ببالك؟"], en: ["Who came", "to mind?"] },
 };
+const portraitSizes = {
+  launch: { ar: 138, en: 89 },
+  morning: { ar: 166, en: 142 },
+  father: { ar: 151, en: 100 },
+};
+type CoverProps = SceneProps & { film: keyof typeof titles };
 
 const useLayout = () => {
   const { width, height } = useVideoConfig();
@@ -25,7 +31,8 @@ function Question({ film, lang }: CoverProps) {
   const [first, second] = titles[film][lang];
   // In portrait, keep the question and the message inside a centered square crop.
   const stacked = wide || (tall && film === "morning");
-  const size = ar ? (wide ? 193 : stacked ? 166 : tall ? 151 : 143) : stacked ? 142 : tall ? 100 : 94;
+  const size = tall ? portraitSizes[film][lang] : wide ? (ar ? 193 : 142) : ar ? 143 : 94;
+  const portraitGap = film === "launch" ? (ar ? 57 : 70) : ar ? 21 : 47;
   const cx = wide ? (ar ? 1440 : 480) : width / 2;
   const y = wide ? 531 : tall ? 308 : 195;
   return (
@@ -53,7 +60,7 @@ function Question({ film, lang }: CoverProps) {
           lineHeight: ar ? 1.26 : 1.035,
           textAlign: "center",
           letterSpacing: ar ? 0 : "-.04em",
-          marginTop: wide ? (ar ? 40 : 55) : tall ? (ar ? 21 : 47) : 26,
+          marginTop: wide ? (ar ? 40 : 55) : tall ? portraitGap : 26,
         }}
       >
         {first}{" "}
@@ -347,7 +354,9 @@ export function Thumbnail({ film, lang }: CoverProps) {
   loadFonts();
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: "#20160f" }}>
-      {film === "morning" ? <MorningArt lang={lang} /> : <FatherArt lang={lang} />}
+      {film === "launch" && <LaunchArt lang={lang} />}
+      {film === "morning" && <MorningArt lang={lang} />}
+      {film === "father" && <FatherArt lang={lang} />}
       <Question lang={lang} film={film} />
     </AbsoluteFill>
   );

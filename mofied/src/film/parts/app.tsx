@@ -182,11 +182,11 @@ const Glyphs: React.FC<{ color: string }> = ({ color }) => (
 );
 
 /** iOS status bar: the time and the cellular, Wi-Fi and battery glyphs, mirrored in Arabic as iOS does. */
-export const StatusBar: React.FC<{ tone: "light" | "dark"; rtl: boolean }> = ({ tone, rtl }) => {
+export const StatusBar: React.FC<{ tone: "light" | "dark"; rtl: boolean; time?: string }> = ({ tone, rtl, time = "9:41" }) => {
   const color = tone === "light" ? "#fff" : "#0a0a0a";
   return (
     <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 54, display: "flex", flexDirection: rtl ? "row-reverse" : "row", alignItems: "center", justifyContent: "space-between", padding: "4px 34px 0 46px", boxSizing: "border-box", zIndex: 20, pointerEvents: "none", ...(rtl ? { padding: "4px 46px 0 34px" } : {}) }}>
-      <span style={{ fontFamily: LATIN, fontWeight: 700, fontSize: 17, color, letterSpacing: "-0.01em" }}>9:41</span>
+      <span style={{ fontFamily: LATIN, fontWeight: 700, fontSize: 17, color, letterSpacing: "-0.01em" }}>{time}</span>
       <Glyphs color={color} />
     </div>
   );
@@ -199,8 +199,8 @@ const button = (side: "left" | "right", top: number, height: number) => (
 
 /** An iPhone (Black Titanium) around a 393 × 852 pt screen: frame, bezel, Dynamic Island, side buttons, the
  *  status bar, the home indicator and a faint glass reflection. Seen straight on, it can also turn a little. */
-export const Phone: React.FC<{ cx: number; cy: number; s: number; ry?: number; rx?: number; opacity?: number; tone?: "light" | "dark"; rtl?: boolean; shadow?: boolean; children: React.ReactNode; style?: React.CSSProperties }> = ({
-  cx, cy, s, ry = 0, rx = 0, opacity = 1, tone = "light", rtl = true, shadow = true, children, style,
+export const Phone: React.FC<{ cx: number; cy: number; s: number; ry?: number; rx?: number; opacity?: number; tone?: "light" | "dark"; rtl?: boolean; time?: string; shadow?: boolean; children: React.ReactNode; style?: React.CSSProperties }> = ({
+  cx, cy, s, ry = 0, rx = 0, opacity = 1, tone = "light", rtl = true, time, shadow = true, children, style,
 }) => {
   const transform = `perspective(2600px) rotateY(${ry}deg) rotateX(${rx}deg) scale(${s})`;
   return (
@@ -214,7 +214,7 @@ export const Phone: React.FC<{ cx: number; cy: number; s: number; ry?: number; r
       <div style={{ position: "absolute", inset: -7, borderRadius: 62, background: "#030303" }} />
       <div style={{ position: "absolute", inset: 0, borderRadius: 55, overflow: "hidden", background: C.screen }}>
         {children}
-        <StatusBar tone={tone} rtl={rtl} />
+        <StatusBar tone={tone} rtl={rtl} time={time} />
         <div style={{ position: "absolute", top: 11, left: (PHONE_W - 126) / 2, width: 126, height: 37, borderRadius: 19, background: "#000", zIndex: 21 }} />
         <div style={{ position: "absolute", bottom: 8, left: (PHONE_W - 139) / 2, width: 139, height: 5, borderRadius: 3, background: tone === "light" ? "#fff" : "#0a0a0a", opacity: 0.9, zIndex: 21 }} />
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(118deg, rgba(255,255,255,0.09) 0%, rgba(255,255,255,0) 30%)", zIndex: 22, pointerEvents: "none" }} />

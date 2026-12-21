@@ -1,4 +1,4 @@
-"""Check and compress the story covers at their original dimensions, then package the PNGs."""
+"""Check and compress the film covers at their original dimensions, then package the PNGs."""
 
 from io import BytesIO
 from pathlib import Path
@@ -31,9 +31,11 @@ def pack_image(path, size):
 
 if __name__ == "__main__":
     covers = []
-    for film in EDIT:
+    for film in ("launch", *EDIT):
         for lang in ("ar", "en"):
             for shape, size in SIZES.items():
+                if film == "launch" and shape == "4x5":
+                    continue
                 cover = OUT / "thumbnails" / f"mofied-{film}-{lang}-{shape}.png"
                 pack_image(cover, size)
                 covers.append(cover)

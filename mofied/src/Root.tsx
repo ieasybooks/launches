@@ -16,18 +16,29 @@ const LANGS: Lang[] = ["ar", "en"];
 export const RemotionRoot: React.FC = () => (
   <>
     {LANGS.flatMap((lang) =>
-      SHAPES.map(([shape, width, height]) => (
-        <Composition
-          key={`Mofied-${lang}-${shape}`}
-          id={`Mofied-${lang}-${shape}`}
-          component={Film}
-          width={width}
-          height={height}
-          fps={FPS}
-          durationInFrames={Math.ceil(buildTimeline(lang).duration * FPS)}
-          defaultProps={{ lang }}
-        />
-      )),
+      SHAPES.map(([shape, width, height]) => {
+        const id = `Mofied-${lang}-${shape}`;
+        return (
+          <React.Fragment key={id}>
+            <Composition
+              id={id}
+              component={Film}
+              width={width}
+              height={height}
+              fps={FPS}
+              durationInFrames={Math.ceil(buildTimeline(lang).duration * FPS)}
+              defaultProps={{ lang }}
+            />
+            <Still
+              id={`Thumb-Mofied-launch-${lang}-${shape}`}
+              component={Thumbnail}
+              width={width}
+              height={height}
+              defaultProps={{ lang, film: "launch" }}
+            />
+          </React.Fragment>
+        );
+      }),
     )}
     {STORIES.flatMap((film) =>
       LANGS.flatMap((lang) =>

@@ -37,6 +37,17 @@ iPhone (Black Titanium, Dynamic Island, real safe areas); nothing on screen is a
 
 Every visual action is timed from a spoken word (`src/film/times.ts`).
 
+### Launch thumbnails
+
+The phone reads 9:08 and the dial reads 10:08, an hour later. Each PNG is ready to upload.
+
+| Language | 16:9 · 1920×1080 | 9:16 · 1080×1920 |
+| --- | --- | --- |
+| العربية | [دقيقة… أم ساعة؟](docs/thumbnails/mofied-launch-ar-16x9.png) | [دقيقة… أم ساعة؟](docs/thumbnails/mofied-launch-ar-9x16.png) |
+| English | [A minute… or an hour?](docs/thumbnails/mofied-launch-en-16x9.png) | [A minute… or an hour?](docs/thumbnails/mofied-launch-en-9x16.png) |
+
+See [Thumbnails](#thumbnails) to edit and render the covers for all three films.
+
 ## Real content
 
 `src/data/content.json` holds unedited records from the live Faqieh session API
@@ -193,7 +204,7 @@ bundles the verified files into `out/mofied-stories.zip`.
 
 ### Thumbnails
 
-The follow-ups each have a cover in Arabic and English for every video size. The breakfast cover
+All three films have covers in Arabic and English for every video size. The breakfast cover
 pairs the breakfast at home with the terrace photo in the feed. The sharing cover shows the Mofied mark
 on a shared link and the opening words of Abdullah's message to his father.
 
@@ -203,9 +214,11 @@ uv run --with pillow --with numpy python scripts/package_thumbnails.py
 ```
 
 Each PNG in `out/thumbnails/` shares its name and dimensions with the matching MP4. The second
-command compresses the PNGs in place to fit 2 MB each and creates `out/mofied-thumbnails.zip`.
-For a single cover in Studio, open the film's composition ID prefixed with `Thumb-`, such as
-`Thumb-Mofied-morning-ar-9x16`. Edit the crops and lettering in `src/stories/Thumbnail.tsx`.
+command compresses all 16 PNGs in place to fit 2 MB each and creates `out/mofied-thumbnails.zip`.
+In Studio, use a cover ID such as `Thumb-Mofied-launch-ar-16x9` or `Thumb-Mofied-morning-ar-9x16`.
+Edit the clock and phone in `src/film/LaunchArt.tsx` and the shared lettering and follow-up artwork
+in `src/stories/Thumbnail.tsx`. To refresh the launch PNGs linked above, copy the four compressed
+`out/thumbnails/mofied-launch-*.png` files into `docs/thumbnails/`.
 
 ### Editing and sound
 

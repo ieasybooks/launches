@@ -16,6 +16,9 @@ Launch films for ieasybooks products, built with [Remotion](https://www.remotion
   answers: the main film in Arabic and English in 16:9, 9:16 and 4:5; twelve Arabic feature films in 9:16 and 4:5;
   a general and 13 personal مشايخ films for scholars in 9:16; the MCP setup film and an 11-minute website tutorial
   in Arabic and English in 16:9, recorded in the real website, apps and assistants, at 60 fps.
+- [2026 Wrapped](hasad-2026/README.md): حصاد ٢٠٢٦, the EasyBooks year in review, told from the viewer's side: what
+  they got, what they did with it and what they wrote, in Arabic and English at 60 fps in 9:16, 4:5 and 16:9, with
+  the last card as six images to share; sound effects only, no voice and no music.
 - [Islam in 200 Q&A](islam200qa/README.md): the redesign film for الإسلام في ٢٠٠ سؤال وجواب, the first Islamic
   open-source app under ieasybooks (2022): the 2022 app changes, on the same question, into the 2026 app, in Arabic
   at 60 fps in 9:16 and 4:5, with the sheikh's own voice and no music.
@@ -40,8 +43,8 @@ Launch films for ieasybooks products, built with [Remotion](https://www.remotion
 - [Yoom.ly](yoomly/README.md) shows how to type `mar7aba` on an English keyboard, press Space for «مرحبا» and copy
   the Arabic text. The 12-second film uses real editor captures and nine taps, with no music or narration.
 
-The launch films render in 16:9 and 9:16. Musicless, Shawared, Yoom.ly and the Mofied follow-ups
-also include 4:5.
+The launch films render in 16:9 and 9:16. 2026 Wrapped, Musicless, Shawared, Yoom.ly and the Mofied
+follow-ups also include 4:5.
 The Musicless audio files and Islam in 200 Q&A films come in 9:16 and 4:5, the Aljam3 MCP setup film in 16:9
 and the Musicless Android setup film in 9:16. The Faqieh project lists its own formats.
 Each directory is a self-contained project with its own
@@ -55,7 +58,7 @@ Remotion and require Node 20+, ffmpeg and Python 3 with [uv](https://docs.astral
 Choose a Remotion project from the repository root.
 
 ```sh
-cd aljam3-desktop # or aljam3-mcp, aljam3-mcp-setup, arabi-tools, arabi-tools-ocr, arabi-tools-tashkeel, faqieh, islam200qa, mofied, musicless, musicless-audio, musicless-firefox-android, shawared, waraqa
+cd aljam3-desktop # or aljam3-mcp, aljam3-mcp-setup, arabi-tools, arabi-tools-ocr, arabi-tools-tashkeel, faqieh, hasad-2026, islam200qa, mofied, musicless, musicless-audio, musicless-firefox-android, shawared, waraqa
 npm ci
 npm run studio
 ```

@@ -1,0 +1,41 @@
+{
+  "voice": {
+    "id": "rPNcQ53R703tTmtue1AT",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8
+    },
+    "seed": 2024,
+    "tag": "[speaking quickly]",
+    "name": "Mazen Lawand – Deep & Professional (ElevenLabs library, Arabic–English bilingual)",
+    "language": "en"
+  },
+  "clips": [
+    {
+      "id": "hook1",
+      "text": "Musicless is now on Safari, for iPhone, iPad and Mac.",
+      "caption": "Musicless is now on Safari, for iPhone, iPad and Mac."
+    },
+    {
+      "id": "hook2",
+      "text": "It removes most of the background music from YouTube videos, and keeps the voices.",
+      "caption": "It removes most of the background music from YouTube videos, and keeps the voices."
+    },
+    {
+      "id": "toggle",
+      "text": "Want the original sound? Just tap the note in the player.",
+      "caption": "Want the original sound? Just tap the note in the player."
+    },
+    {
+      "id": "local",
+      "text": "It all runs on your device, and your audio is never uploaded.",
+      "caption": "It all runs on your device, and your audio is never uploaded."
+    },
+    {
+      "id": "cta",
+      "text": "It's free. Get it now on the Musicless website.",
+      "caption": "It's free. Get it now on the Musicless website."
+    }
+  ]
+}

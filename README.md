@@ -34,6 +34,9 @@ Launch films for ieasybooks products, built with [Remotion](https://www.remotion
 - [Musicless on Android](musicless-firefox-android/README.md): the how-to film for setting up Musicless in Firefox
   on an Android phone, with uBlock Origin and Video Background Play Fix, in English and Arabic at 60 fps in 9:16:
   real recordings of the phone, and no music.
+- [Musicless on Safari](musicless-safari/README.md): the announcement for Musicless on Safari for iPhone, iPad and Mac,
+  in English and Arabic at 60 fps in 4:5 and 9:16: three drawn devices, the extension's own note in the player, and no
+  music.
 - [Shawared](shawared/README.md): the launch film for شوارد, Arabic poetry as it is recited, in Arabic and English
   at 60 fps in 9:16, 4:5 and 16:9: a real recitation, the live app recorded state by state and redrawn on an
   iPhone, and no music.
@@ -45,8 +48,8 @@ Launch films for ieasybooks products, built with [Remotion](https://www.remotion
 
 The launch films render in 16:9 and 9:16. 2026 Wrapped, Musicless, Shawared, Yoom.ly and the Mofied
 follow-ups also include 4:5.
-The Musicless audio files and Islam in 200 Q&A films come in 9:16 and 4:5, the Aljam3 MCP setup film in 16:9
-and the Musicless Android setup film in 9:16. The Faqieh project lists its own formats.
+The Musicless audio files, Musicless on Safari and Islam in 200 Q&A films come in 9:16 and 4:5, the Aljam3 MCP
+setup film in 16:9 and the Musicless Android setup film in 9:16. The Faqieh project lists its own formats.
 Each directory is a self-contained project with its own
 dependencies, scripts, narration, demo data and assets. The launch films' original Git histories are preserved.
 
@@ -58,7 +61,7 @@ Remotion and require Node 20+, ffmpeg and Python 3 with [uv](https://docs.astral
 Choose a Remotion project from the repository root.
 
 ```sh
-cd aljam3-desktop # or aljam3-mcp, aljam3-mcp-setup, arabi-tools, arabi-tools-ocr, arabi-tools-tashkeel, faqieh, hasad-2026, islam200qa, mofied, musicless, musicless-audio, musicless-firefox-android, shawared, waraqa
+cd aljam3-desktop # or aljam3-mcp, aljam3-mcp-setup, arabi-tools, arabi-tools-ocr, arabi-tools-tashkeel, faqieh, hasad-2026, islam200qa, mofied, musicless, musicless-audio, musicless-firefox-android, musicless-safari, shawared, waraqa
 npm ci
 npm run studio
 ```
